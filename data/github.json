@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T05:20:17.051Z",
+  "fetchedAt": "2026-11-29T05:20:23.265Z",
   "profile": {
     "name": "Eric Trenkel",
     "login": "bostrot",
@@ -9,16 +9,16 @@
     "publicRepos": 69
   },
   "totals": {
-    "stars": 5176,
+    "stars": 5179,
     "forks": 463,
     "repos": 44,
     "firstRepoCreatedAt": "2016-02-03T09:31:29Z",
-    "releaseDownloads": 188192
+    "releaseDownloads": 188432
   },
   "releases": {
     "wslmanager": {
       "count": 75,
-      "downloads": 175783,
+      "downloads": 176020,
       "latestTag": "v2.6.1",
       "latestAt": "2026-11-19"
     },
@@ -30,7 +30,7 @@
     },
     "PowerToysRunPluginWinget": {
       "count": 9,
-      "downloads": 12409,
+      "downloads": 12412,
       "latestTag": "v1.3.0",
       "latestAt": "2024-05-30"
     }
@@ -41,7 +41,7 @@
       "description": "GUI for the Windows Subsystem for Linux — and native Linux/macOS VMs on Mac. Install, back up, move and configure distros without CLI flags; AI assistant with tools, MCP server for agents, remote WSL over SSH.",
       "url": "https://github.com/bostrot/wslmanager",
       "homepage": "https://wslmanager.com",
-      "stars": 4075,
+      "stars": 4077,
       "forks": 186,
       "language": "Dart",
       "topics": [
@@ -104,7 +104,7 @@
         "winget-cli",
         "wingetui"
       ],
-      "pushedAt": "2026-11-28T00:51:57Z"
+      "pushedAt": "2026-11-29T00:57:00Z"
     },
     {
       "name": "flutter_android_pip",
@@ -196,7 +196,7 @@
       "description": "Local Home Assistant integration for the 2easy DX482 video doorbell (door control, RTSP video, ring detection)",
       "url": "https://github.com/bostrot/hacs-dx482-doorbell",
       "homepage": null,
-      "stars": 6,
+      "stars": 7,
       "forks": 1,
       "language": "Python",
       "topics": [
@@ -291,7 +291,7 @@
       "forks": 0,
       "language": "Dart",
       "topics": [],
-      "pushedAt": "2026-11-28T03:31:15Z"
+      "pushedAt": "2026-11-28T06:55:21Z"
     },
     {
       "name": "flutter_applovin",
@@ -365,7 +365,7 @@
       "forks": 0,
       "language": null,
       "topics": [],
-      "pushedAt": "2026-11-27T05:22:09Z"
+      "pushedAt": "2026-11-28T05:20:49Z"
     },
     {
       "name": "bostrot.pro",
@@ -486,7 +486,7 @@
       "forks": 0,
       "language": "HTML",
       "topics": [],
-      "pushedAt": "2026-11-27T05:21:43Z"
+      "pushedAt": "2026-11-28T05:20:19Z"
     },
     {
       "name": "ResilioBridge",
