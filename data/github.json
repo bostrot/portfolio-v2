@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-11-29T05:20:23.265Z",
+  "fetchedAt": "2026-11-30T05:23:24.552Z",
   "profile": {
     "name": "Eric Trenkel",
     "login": "bostrot",
     "avatarUrl": "https://avatars.githubusercontent.com/u/7342321?v=4",
     "url": "https://github.com/bostrot",
     "followers": 172,
-    "publicRepos": 69
+    "publicRepos": 71
   },
   "totals": {
     "stars": 5179,
-    "forks": 463,
-    "repos": 44,
+    "forks": 462,
+    "repos": 45,
     "firstRepoCreatedAt": "2016-02-03T09:31:29Z",
-    "releaseDownloads": 188432
+    "releaseDownloads": 189077
   },
   "releases": {
     "wslmanager": {
-      "count": 75,
-      "downloads": 176020,
-      "latestTag": "v2.6.1",
-      "latestAt": "2026-11-19"
+      "count": 76,
+      "downloads": 176663,
+      "latestTag": "v2.7.0",
+      "latestAt": "2026-11-29"
     },
     "telegram-support-bot": {
       "count": 18,
@@ -30,7 +30,7 @@
     },
     "PowerToysRunPluginWinget": {
       "count": 9,
-      "downloads": 12412,
+      "downloads": 12414,
       "latestTag": "v1.3.0",
       "latestAt": "2024-05-30"
     }
@@ -63,7 +63,7 @@
         "wsl",
         "wsl2"
       ],
-      "pushedAt": "2026-11-27T20:52:18Z"
+      "pushedAt": "2026-11-30T04:09:26Z"
     },
     {
       "name": "telegram-support-bot",
@@ -71,7 +71,7 @@
       "url": "https://github.com/bostrot/telegram-support-bot",
       "homepage": "https://botspace.bostrot.com",
       "stars": 620,
-      "forks": 206,
+      "forks": 205,
       "language": "TypeScript",
       "topics": [
         "bot",
@@ -85,7 +85,7 @@
         "ticketing",
         "ticketing-system"
       ],
-      "pushedAt": "2026-11-27T20:29:35Z"
+      "pushedAt": "2026-11-30T03:02:25Z"
     },
     {
       "name": "PowerToysRunPluginWinget",
@@ -104,7 +104,7 @@
         "winget-cli",
         "wingetui"
       ],
-      "pushedAt": "2026-11-29T00:57:00Z"
+      "pushedAt": "2026-11-30T00:57:36Z"
     },
     {
       "name": "flutter_android_pip",
@@ -291,7 +291,7 @@
       "forks": 0,
       "language": "Dart",
       "topics": [],
-      "pushedAt": "2026-11-28T06:55:21Z"
+      "pushedAt": "2026-11-30T05:07:58Z"
     },
     {
       "name": "flutter_applovin",
@@ -365,7 +365,7 @@
       "forks": 0,
       "language": null,
       "topics": [],
-      "pushedAt": "2026-11-28T05:20:49Z"
+      "pushedAt": "2026-11-29T05:20:46Z"
     },
     {
       "name": "bostrot.pro",
@@ -431,7 +431,7 @@
       "forks": 0,
       "language": "Ruby",
       "topics": [],
-      "pushedAt": "2026-11-26T18:55:32Z"
+      "pushedAt": "2026-11-29T18:23:25Z"
     },
     {
       "name": "lasercut-browser",
@@ -454,6 +454,22 @@
       "language": "Rust",
       "topics": [],
       "pushedAt": "2026-11-05T20:26:03Z"
+    },
+    {
+      "name": "mautrix-kleinanzeigen",
+      "description": "A Matrix-Kleinanzeigen bridge (mautrix-go bridgev2): Kleinanzeigen chats in Matrix",
+      "url": "https://github.com/bostrot/mautrix-kleinanzeigen",
+      "homepage": null,
+      "stars": 0,
+      "forks": 0,
+      "language": "Go",
+      "topics": [
+        "bridge",
+        "kleinanzeigen",
+        "matrix",
+        "mautrix"
+      ],
+      "pushedAt": "2026-11-29T19:03:08Z"
     },
     {
       "name": "packages-repo",
@@ -486,7 +502,7 @@
       "forks": 0,
       "language": "HTML",
       "topics": [],
-      "pushedAt": "2026-11-28T05:20:19Z"
+      "pushedAt": "2026-11-29T05:20:25Z"
     },
     {
       "name": "ResilioBridge",
