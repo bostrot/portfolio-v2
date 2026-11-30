@@ -21,7 +21,7 @@ code{font-size:.9em} ul{padding-left:1.3rem}
 <p><em>Effective: 30 November 2026</em></p>
 <p>Sennit is a messenger for Matrix and the networks bridged into it. The app has no crash reporting, no advertising and no tracking, and sends anonymous usage statistics <a href="#analytics">only if you opt in</a>. What the developer can see depends on <strong>which server you use</strong>:</p>
 <ul>
-  <li><strong>Your own Matrix server, or one run by someone else:</strong> the developer receives nothing (apart from anonymous usage statistics, if you opt in). Everything goes to the server you chose, and its operator's policy applies.</li>
+  <li><strong>Your own Matrix server, or one run by someone else:</strong> the developer receives nothing (apart from anonymous usage statistics, if you opt in, and the <a href="#push">push notifications</a> the App Store and Google Play versions pass through our push gateway). Everything goes to the server you chose, and its operator's policy applies.</li>
   <li><strong>Our public server, matrix.aachen.dev</strong> (the default on the sign-in screen), and the bridges we run next to it: we operate that server, so the data in the next section is stored on our infrastructure.</li>
 </ul>
 <h2>Controller</h2>
@@ -71,12 +71,20 @@ code{font-size:.9em} ul{padding-left:1.3rem}
   <li><strong>Other people's messages.</strong> Messages you ask about may contain what others wrote to you. They are processed only to answer your request, as above, and not kept.</li>
 </ul>
 <p>Legal basis: performance of the contract (Art. 6(1)(b) GDPR).</p>
+<h2 id="push">Push notifications</h2>
+<p>The App Store and Google Play versions can wake your phone when a message arrives while Sennit is closed. Before they do, Sennit explains this once and asks you.</p>
+<ul>
+  <li><strong>What is sent:</strong> this device's push token, the ID of the room and of the event, your unread count, and the time. Never the message text, the sender or the room name: Sennit asks your homeserver for “event ID only” notifications, and fetches and decrypts the message itself, on your device.</li>
+  <li><strong>Who gets it:</strong> your homeserver sends it to Sennit's push gateway (push.bostrot.com, run by the developer in Germany), which passes it to Google (Firebase Cloud Messaging) on Android or Apple (Apple Push Notification service) on iOS for delivery to your device. Google and Apple handle it under their own privacy policies.</li>
+  <li><strong>What the gateway keeps:</strong> nothing that links your token to your account or to a conversation. It keeps no access log; its error log is deleted after 7 days.</li>
+  <li><strong>Your choice:</strong> in Settings → Notifications → Push you can use your own gateway instead, or turn push off, which removes this device from your homeserver and deletes the push token. On Android, the built-in connection and UnifiedPush notify you without Google or Sennit's gateway. Builds from the release page do not use Sennit's gateway unless you choose it.</li>
+</ul>
 <h2>Where your data goes</h2>
 <p>Sennit talks to:</p>
 <ul>
   <li><strong>The Matrix homeserver you sign in to:</strong> ours (above) or one you chose. Messages, media, contacts and encryption keys sync with it.</li>
   <li><strong>The bridges on that server.</strong> On ours, they run as described above. If you run your own, they run under your control. The networks they connect to see what any client on them sees.</li>
-  <li><strong>A push gateway, only if you set one.</strong> None is set by default, and we do not run one. Pushes carry only event and room IDs, never message text.</li>
+  <li><strong>A push gateway:</strong> Sennit's, as described <a href="#push">above</a>, if you accept it, or your own. Pushes carry only event and room IDs, never message text.</li>
   <li><strong>Optional AI endpoints.</strong> Voice transcription, semantic search embeddings, reply suggestions, quick messages and auto-reply only run if you configure an endpoint for them. A quick message sends the last twelve messages of the chat you picked it in, only when you pick it, and its draft lands in the composer — nothing is sent to the chat until you do. On-device models never send audio or text anywhere. If you point Sennit at a remote endpoint, the content you asked it to process is sent to that endpoint — which, again, you chose and control.</li>
 </ul>
 <h2>Auto-reply</h2>
