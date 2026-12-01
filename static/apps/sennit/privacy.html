@@ -18,7 +18,7 @@ code{font-size:.9em} ul{padding-left:1.3rem}
 <body>
 <main>
 <h1>Sennit Privacy Policy</h1>
-<p><em>Effective: 30 November 2026</em></p>
+<p><em>Effective: 1 December 2026</em></p>
 <p>Sennit is a messenger for Matrix and the networks bridged into it. The app has no crash reporting, no advertising and no tracking, and sends anonymous usage statistics <a href="#analytics">only if you opt in</a>. What the developer can see depends on <strong>which server you use</strong>:</p>
 <ul>
   <li><strong>Your own Matrix server, or one run by someone else:</strong> the developer receives nothing (apart from anonymous usage statistics, if you opt in, and the <a href="#push">push notifications</a> the App Store and Google Play versions pass through our push gateway). Everything goes to the server you chose, and its operator's policy applies.</li>
@@ -60,7 +60,7 @@ code{font-size:.9em} ul{padding-left:1.3rem}
 <p>Sennit Pro is an optional one-time purchase.</p>
 <ul>
   <li><strong>From the App Store or Google Play:</strong> Apple or Google handle the payment and tell the app whether you own Pro. The developer receives the store's usual sales reports, which contain no messages, contacts or other content from the app.</li>
-  <li><strong>Builds downloaded from the project's release page:</strong> you buy a licence key through Stripe. Stripe processes the payment, and the developer keeps your email address and licence key to deliver and support the licence. When you enter the key, the app sends <strong>the key and nothing else</strong> — no device id, account or app data — to the developer's licence service to check that it is valid.</li>
+  <li><strong>Builds downloaded from the project's release page:</strong> you buy a licence key through Stripe. Stripe processes the payment, and the developer keeps your email address and licence key to deliver and support the licence. A key works on up to five devices at a time. To count them, the app sends the developer's licence service the key, the platform (for example "Windows") and an <strong>anonymous device ID</strong>: a salted hash of a random number made up for this install, which says nothing about you or your hardware. It sends no account, name or app data. It does so when you enter the key, at app start and about once a week. The service keeps, per key, each device's ID, platform, the name you give it and when it was first and last seen; a device not seen for 180 days is deleted.</li>
 </ul>
 <h2 id="sennit-ai">Sennit AI</h2>
 <p>Sennit AI is an optional subscription that brings an AI model for Sennit's AI features (<a href="terms.html">terms of use</a>). It is off unless you subscribe and pick it in Settings &gt; AI.</p>
