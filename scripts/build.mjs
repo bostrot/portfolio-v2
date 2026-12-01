@@ -476,6 +476,12 @@ await writeSeoFiles(DIST_BOSTROT, BOSTROT_URL);
 // a CNAME file there, and .nojekyll disables Jekyll processing.
 await writeFile(path.join(DIST_BOSTROT, 'CNAME'), 'bostrot.com\n');
 await writeFile(path.join(DIST_BOSTROT, '.nojekyll'), '');
+// Bluesky verifies the @bostrot.com handle over HTTPS; this is the account's DID.
+await mkdir(path.join(DIST_BOSTROT, '.well-known'), { recursive: true });
+await writeFile(
+  path.join(DIST_BOSTROT, '.well-known', 'atproto-did'),
+  'did:plc:pkvadsubxjsgolhh4memtdkh\n'
+);
 
 console.log(
   `Built dist/: ${featured.projects.length} featured, ${gridRepos.length} grid repos, data from ${updated}.`
