@@ -7,6 +7,7 @@
  */
 
 import { readFile, writeFile, mkdir, cp, readdir, rm, rename } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
@@ -492,6 +493,35 @@ await writeFile(
   path.join(DIST_BOSTROT, '.well-known', 'atproto-did'),
   'did:plc:pkvadsubxjsgolhh4memtdkh\n'
 );
+
+/* ---------- cache busting ----------
+   Cloudflare and browsers cache style.css/main.js for hours, so a new page
+   could pair with stale assets. Append a content hash to every local
+   stylesheet and script reference in the rendered pages. */
+
+const assetVersion = async (dist, ref, cache) => {
+  if (!cache.has(ref)) {
+    const body = await readFile(path.join(dist, ref));
+    cache.set(ref, createHash('sha256').update(body).digest('hex').slice(0, 10));
+  }
+  return cache.get(ref);
+};
+
+for (const dist of [DIST, DIST_BOSTROT]) {
+  const cache = new Map();
+  const pages = (await readdir(dist)).filter((f) => f.endsWith('.html'));
+  for (const page of pages) {
+    const file = path.join(dist, page);
+    const html = await readFile(file, 'utf8');
+    const refs = [...html.matchAll(/(?:href|src)="([^":?#]+\.(?:css|js))"/g)].map((m) => m[1]);
+    let out = html;
+    for (const ref of new Set(refs)) {
+      const v = await assetVersion(dist, ref, cache);
+      out = out.replaceAll(`"${ref}"`, `"${ref}?v=${v}"`);
+    }
+    if (out !== html) await writeFile(file, out);
+  }
+}
 
 console.log(
   `Built dist/: ${featured.projects.length} featured, ${gridRepos.length} grid repos, data from ${updated}.`
