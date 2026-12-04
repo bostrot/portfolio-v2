@@ -417,7 +417,17 @@ const bostrotJsonld = {
         addressLocality: 'Pulheim',
         addressCountry: 'DE',
       },
-      sameAs: ['https://github.com/bostrot', 'https://wslmanager.com'],
+      sameAs: ['https://github.com/bostrot', 'https://wslmanager.com', 'https://sennit.app'],
+    },
+    {
+      '@type': 'SoftwareApplication',
+      name: 'Sennit',
+      description:
+        'All your chats in one private inbox on your own Matrix server. Open source.',
+      url: 'https://sennit.app',
+      applicationCategory: 'CommunicationApplication',
+      operatingSystem: 'Android, iOS, Windows, macOS, Linux',
+      author: { '@id': `${BOSTROT_URL}#org` },
     },
     ...featured.projects.map((p) => {
       const live = repoByName.get(p.repo);
