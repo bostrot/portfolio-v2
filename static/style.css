@@ -392,6 +392,49 @@ main { max-width: 1060px; margin: 0 auto; padding: 0 1.5rem; }
   opacity: 0.9;
 }
 
+/* bostrot.com "New" showcase */
+
+.showcase {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: center;
+  background: linear-gradient(160deg, var(--bg-card), var(--bg-raise));
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 2.2rem 2.4rem;
+  overflow: hidden;
+}
+
+.showcase-head { display: flex; align-items: center; gap: 1rem; }
+.showcase-icon { width: 56px; height: 56px; border-radius: 14px; flex: none; }
+.showcase h3 { font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; line-height: 1.2; }
+.showcase h3 a { color: var(--text); }
+.showcase h3 a:hover { color: var(--accent); text-decoration: none; }
+.showcase-kicker { color: var(--accent-2); }
+
+.showcase-lead { font-size: 1.06rem; margin-top: 1.2rem; max-width: 48ch; }
+
+.showcase-points { list-style: none; display: grid; gap: 0.45rem; margin-top: 1rem; color: var(--text-dim); font-size: 0.93rem; }
+.showcase-points li { padding-left: 1.1rem; position: relative; }
+.showcase-points li::before { content: "▹"; position: absolute; left: 0; top: 0; color: var(--accent); }
+
+.showcase .hero-actions { margin-top: 1.4rem; }
+
+.showcase-shots { display: flex; justify-content: center; gap: 1rem; }
+.showcase-shots img {
+  width: min(46%, 190px); height: auto;
+  border-radius: 18px;
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow);
+}
+.showcase-shots img:last-child { transform: translateY(1.5rem); }
+
+@media (max-width: 860px) {
+  .showcase { grid-template-columns: 1fr; padding: 1.7rem 1.4rem 2.6rem; gap: 2rem; }
+}
+
 /* ---------- writing ---------- */
 
 .post-list { display: grid; gap: 0.7rem; }
