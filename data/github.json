@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T05:57:23.132Z",
+  "fetchedAt": "2026-12-05T14:22:22.660Z",
   "profile": {
     "name": "Eric Trenkel",
     "login": "bostrot",
@@ -13,20 +13,20 @@
     "forks": 465,
     "repos": 46,
     "firstRepoCreatedAt": "2016-02-03T09:31:29Z",
-    "releaseDownloads": 190606
+    "releaseDownloads": 190883
   },
   "releases": {
     "wslmanager": {
       "count": 76,
-      "downloads": 178190,
+      "downloads": 178467,
       "latestTag": "v2.7.0",
       "latestAt": "2026-11-29"
     },
     "telegram-support-bot": {
-      "count": 18,
+      "count": 19,
       "downloads": 0,
-      "latestTag": "v6.0.1",
-      "latestAt": "2026-11-19"
+      "latestTag": "v6.1.0",
+      "latestAt": "2026-12-04"
     },
     "PowerToysRunPluginWinget": {
       "count": 9,
@@ -63,7 +63,7 @@
         "wsl",
         "wsl2"
       ],
-      "pushedAt": "2026-12-03T04:05:12Z"
+      "pushedAt": "2026-12-04T23:03:51Z"
     },
     {
       "name": "telegram-support-bot",
@@ -85,7 +85,7 @@
         "ticketing",
         "ticketing-system"
       ],
-      "pushedAt": "2026-12-02T03:02:15Z"
+      "pushedAt": "2026-12-04T22:09:48Z"
     },
     {
       "name": "PowerToysRunPluginWinget",
@@ -104,7 +104,7 @@
         "winget-cli",
         "wingetui"
       ],
-      "pushedAt": "2026-12-04T01:28:43Z"
+      "pushedAt": "2026-12-05T08:26:17Z"
     },
     {
       "name": "flutter_android_pip",
@@ -258,7 +258,7 @@
       "forks": 1,
       "language": "Dart",
       "topics": [],
-      "pushedAt": "2026-12-04T05:55:11Z"
+      "pushedAt": "2026-12-05T08:27:57Z"
     },
     {
       "name": "bostrot",
@@ -365,7 +365,7 @@
       "forks": 0,
       "language": null,
       "topics": [],
-      "pushedAt": "2026-12-03T05:02:18Z"
+      "pushedAt": "2026-12-04T06:01:45Z"
     },
     {
       "name": "bostrot.pro",
@@ -431,7 +431,7 @@
       "forks": 0,
       "language": "Ruby",
       "topics": [],
-      "pushedAt": "2026-12-02T21:16:14Z"
+      "pushedAt": "2026-12-05T07:53:29Z"
     },
     {
       "name": "lasercut-browser",
@@ -502,7 +502,7 @@
       "forks": 0,
       "language": "HTML",
       "topics": [],
-      "pushedAt": "2026-12-04T05:56:49Z"
+      "pushedAt": "2026-12-04T06:01:23Z"
     },
     {
       "name": "ResilioBridge",
@@ -546,7 +546,7 @@
       "forks": 0,
       "language": "Astro",
       "topics": [],
-      "pushedAt": "2026-11-30T05:38:43Z"
+      "pushedAt": "2026-12-05T07:43:02Z"
     }
   ]
 }
