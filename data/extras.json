@@ -1,29 +1,29 @@
 {
-  "fetchedAt": "2026-12-07T17:00:14.330Z",
+  "fetchedAt": "2026-12-08T16:43:27.361Z",
   "docker": {
-    "totalPulls": 50139,
+    "totalPulls": 50217,
     "repos": {
-      "gitlab-runner": 23494,
+      "gitlab-runner": 23495,
       "ghost-buster": 670,
       "ghost-static-site-generator": 3572,
       "plausible": 821,
       "who-crawler-dependencies": 417,
-      "telegram-support-bot": 10579,
-      "openvpn-client": 898,
-      "openconnect-client": 929,
-      "telegram-send-crawler": 877,
+      "telegram-support-bot": 10624,
+      "openvpn-client": 903,
+      "openconnect-client": 934,
+      "telegram-send-crawler": 879,
       "flutter": 268,
       "ncftp": 545,
       "frigate-wheels": 147,
       "caddy": 233,
-      "protonmail-bridge": 2163,
+      "protonmail-bridge": 2164,
       "bridge-manager": 1669,
       "paperless-mcp": 590,
-      "mautrix-mattermost": 1227,
-      "maestro": 407,
+      "mautrix-mattermost": 1237,
+      "maestro": 409,
       "paseo": 489,
-      "mautrix-kleinanzeigen": 99,
-      "mautrix-line": 45
+      "mautrix-kleinanzeigen": 101,
+      "mautrix-line": 50
     }
   },
   "stackoverflow": {
@@ -42,11 +42,11 @@
       },
       "chunked_downloader": {
         "likes": 7,
-        "downloads30d": 733
+        "downloads30d": 751
       },
       "flutter_android_pip": {
         "likes": 17,
-        "downloads30d": 98
+        "downloads30d": 101
       }
     }
   },
