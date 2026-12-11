@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T20:53:35.387Z",
+  "fetchedAt": "2026-12-11T21:58:16.693Z",
   "profile": {
     "name": "Eric Trenkel",
     "login": "bostrot",
@@ -9,16 +9,16 @@
     "publicRepos": 72
   },
   "totals": {
-    "stars": 5200,
+    "stars": 5203,
     "forks": 466,
     "repos": 46,
     "firstRepoCreatedAt": "2016-02-03T09:31:29Z",
-    "releaseDownloads": 193075
+    "releaseDownloads": 193486
   },
   "releases": {
     "wslmanager": {
       "count": 77,
-      "downloads": 180652,
+      "downloads": 181062,
       "latestTag": "v2.8.0",
       "latestAt": "2026-12-05"
     },
@@ -30,7 +30,7 @@
     },
     "PowerToysRunPluginWinget": {
       "count": 9,
-      "downloads": 12423,
+      "downloads": 12424,
       "latestTag": "v1.3.0",
       "latestAt": "2024-05-30"
     }
@@ -41,7 +41,7 @@
       "description": "GUI for the Windows Subsystem for Linux — and native Linux/macOS VMs on Mac. Install, back up, move and configure distros without CLI flags; AI assistant with tools, MCP server for agents, remote WSL over SSH.",
       "url": "https://github.com/bostrot/wslmanager",
       "homepage": "https://wslmanager.com",
-      "stars": 4098,
+      "stars": 4100,
       "forks": 188,
       "language": "Dart",
       "topics": [
@@ -92,7 +92,7 @@
       "description": "Winget plugin for PowerToys Run",
       "url": "https://github.com/bostrot/PowerToysRunPluginWinget",
       "homepage": null,
-      "stars": 335,
+      "stars": 336,
       "forks": 17,
       "language": "C#",
       "topics": [
@@ -104,7 +104,7 @@
         "winget-cli",
         "wingetui"
       ],
-      "pushedAt": "2026-12-10T14:51:27Z"
+      "pushedAt": "2026-12-11T15:45:19Z"
     },
     {
       "name": "flutter_android_pip",
@@ -247,7 +247,7 @@
       "forks": 1,
       "language": "Dart",
       "topics": [],
-      "pushedAt": "2026-12-10T19:47:56Z"
+      "pushedAt": "2026-12-11T18:48:04Z"
     },
     {
       "name": "RustyFS",
@@ -365,7 +365,7 @@
       "forks": 0,
       "language": null,
       "topics": [],
-      "pushedAt": "2026-12-09T18:58:40Z"
+      "pushedAt": "2026-12-10T20:53:59Z"
     },
     {
       "name": "bostrot.pro",
@@ -502,7 +502,7 @@
       "forks": 0,
       "language": "HTML",
       "topics": [],
-      "pushedAt": "2026-12-09T18:57:57Z"
+      "pushedAt": "2026-12-10T20:53:37Z"
     },
     {
       "name": "ResilioBridge",
