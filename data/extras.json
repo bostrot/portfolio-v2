@@ -1,29 +1,29 @@
 {
-  "fetchedAt": "2026-12-12T20:44:28.892Z",
+  "fetchedAt": "2026-12-13T19:56:08.623Z",
   "docker": {
-    "totalPulls": 50672,
+    "totalPulls": 50850,
     "repos": {
-      "gitlab-runner": 23496,
-      "ghost-buster": 674,
-      "ghost-static-site-generator": 3578,
-      "plausible": 829,
-      "who-crawler-dependencies": 419,
-      "telegram-support-bot": 10936,
-      "openvpn-client": 912,
-      "openconnect-client": 940,
-      "telegram-send-crawler": 884,
-      "flutter": 271,
-      "ncftp": 550,
-      "frigate-wheels": 148,
-      "caddy": 236,
-      "protonmail-bridge": 2173,
-      "bridge-manager": 1673,
-      "paperless-mcp": 595,
-      "mautrix-mattermost": 1240,
+      "gitlab-runner": 23501,
+      "ghost-buster": 680,
+      "ghost-static-site-generator": 3586,
+      "plausible": 840,
+      "who-crawler-dependencies": 422,
+      "telegram-support-bot": 11007,
+      "openvpn-client": 920,
+      "openconnect-client": 947,
+      "telegram-send-crawler": 889,
+      "flutter": 272,
+      "ncftp": 557,
+      "frigate-wheels": 151,
+      "caddy": 239,
+      "protonmail-bridge": 2177,
+      "bridge-manager": 1679,
+      "paperless-mcp": 601,
+      "mautrix-mattermost": 1253,
       "maestro": 411,
-      "paseo": 494,
-      "mautrix-kleinanzeigen": 162,
-      "mautrix-line": 51
+      "paseo": 497,
+      "mautrix-kleinanzeigen": 168,
+      "mautrix-line": 53
     }
   },
   "stackoverflow": {
@@ -38,15 +38,15 @@
     "packages": {
       "plausible_analytics": {
         "likes": 17,
-        "downloads30d": 2820
+        "downloads30d": 2887
       },
       "chunked_downloader": {
         "likes": 7,
-        "downloads30d": 756
+        "downloads30d": 775
       },
       "flutter_android_pip": {
         "likes": 17,
-        "downloads30d": 107
+        "downloads30d": 100
       }
     }
   },
