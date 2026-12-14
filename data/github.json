@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-12-13T19:56:07.333Z",
+  "fetchedAt": "2026-12-14T22:40:14.702Z",
   "profile": {
     "name": "Eric Trenkel",
     "login": "bostrot",
     "avatarUrl": "https://avatars.githubusercontent.com/u/7342321?v=4",
     "url": "https://github.com/bostrot",
     "followers": 174,
-    "publicRepos": 72
+    "publicRepos": 73
   },
   "totals": {
-    "stars": 5211,
+    "stars": 5214,
     "forks": 466,
-    "repos": 46,
+    "repos": 47,
     "firstRepoCreatedAt": "2016-02-03T09:31:29Z",
-    "releaseDownloads": 194619
+    "releaseDownloads": 195094
   },
   "releases": {
     "wslmanager": {
       "count": 78,
-      "downloads": 182193,
+      "downloads": 182667,
       "latestTag": "v2.8.1",
       "latestAt": "2026-12-11"
     },
@@ -30,7 +30,7 @@
     },
     "PowerToysRunPluginWinget": {
       "count": 9,
-      "downloads": 12426,
+      "downloads": 12427,
       "latestTag": "v1.3.0",
       "latestAt": "2024-05-30"
     }
@@ -63,7 +63,7 @@
         "wsl",
         "wsl2"
       ],
-      "pushedAt": "2026-12-13T09:58:29Z"
+      "pushedAt": "2026-12-14T04:06:32Z"
     },
     {
       "name": "telegram-support-bot",
@@ -85,14 +85,14 @@
         "ticketing",
         "ticketing-system"
       ],
-      "pushedAt": "2026-12-11T22:09:07Z"
+      "pushedAt": "2026-12-14T03:04:54Z"
     },
     {
       "name": "PowerToysRunPluginWinget",
       "description": "Winget plugin for PowerToys Run",
       "url": "https://github.com/bostrot/PowerToysRunPluginWinget",
       "homepage": null,
-      "stars": 336,
+      "stars": 337,
       "forks": 17,
       "language": "C#",
       "topics": [
@@ -104,7 +104,7 @@
         "winget-cli",
         "wingetui"
       ],
-      "pushedAt": "2026-12-13T13:52:03Z"
+      "pushedAt": "2026-12-14T14:52:45Z"
     },
     {
       "name": "flutter_android_pip",
@@ -181,6 +181,17 @@
       "pushedAt": "2026-08-30T11:02:47Z"
     },
     {
+      "name": "sennit",
+      "description": "Every conversation, one thread. Self-hosted unified messenger for Matrix + mautrix bridges.",
+      "url": "https://github.com/bostrot/sennit",
+      "homepage": "https://sennit.app",
+      "stars": 11,
+      "forks": 1,
+      "language": "Dart",
+      "topics": [],
+      "pushedAt": "2026-12-14T18:48:25Z"
+    },
+    {
       "name": "cloudflare-stream-uploader",
       "description": "A NodeJS Cloudflare Stream uploader.",
       "url": "https://github.com/bostrot/cloudflare-stream-uploader",
@@ -190,17 +201,6 @@
       "language": "JavaScript",
       "topics": [],
       "pushedAt": "2019-02-02T00:04:18Z"
-    },
-    {
-      "name": "sennit",
-      "description": "Every conversation, one thread. Self-hosted unified messenger for Matrix + mautrix bridges.",
-      "url": "https://github.com/bostrot/sennit",
-      "homepage": "https://sennit.app",
-      "stars": 9,
-      "forks": 1,
-      "language": "Dart",
-      "topics": [],
-      "pushedAt": "2026-12-13T19:39:38Z"
     },
     {
       "name": "hacs-dx482-doorbell",
@@ -365,7 +365,7 @@
       "forks": 0,
       "language": null,
       "topics": [],
-      "pushedAt": "2026-12-12T20:45:11Z"
+      "pushedAt": "2026-12-13T19:56:58Z"
     },
     {
       "name": "bostrot.pro",
@@ -456,6 +456,23 @@
       "pushedAt": "2026-11-05T20:26:03Z"
     },
     {
+      "name": "mac-llm-finetune",
+      "description": "Scripts for fine-tuning and evaluating a 35B MoE model on an Apple Silicon Mac with MLX",
+      "url": "https://github.com/bostrot/mac-llm-finetune",
+      "homepage": null,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "topics": [
+        "apple-silicon",
+        "fine-tuning",
+        "llm",
+        "lora",
+        "mlx"
+      ],
+      "pushedAt": "2026-12-14T16:01:38Z"
+    },
+    {
       "name": "mautrix-kleinanzeigen",
       "description": "A Matrix-Kleinanzeigen bridge (mautrix-go bridgev2): Kleinanzeigen chats in Matrix",
       "url": "https://github.com/bostrot/mautrix-kleinanzeigen",
@@ -502,7 +519,7 @@
       "forks": 0,
       "language": "HTML",
       "topics": [],
-      "pushedAt": "2026-12-12T20:44:30Z"
+      "pushedAt": "2026-12-13T19:56:09Z"
     },
     {
       "name": "ResilioBridge",
