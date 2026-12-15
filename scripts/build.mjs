@@ -72,7 +72,11 @@ const repoByName = new Map(github.repos.map((r) => [r.name, r]));
 
 /* ---------- featured cards ---------- */
 
-const featuredHtml = featured.projects
+// A card shows on both sites unless its "sites" list names only one
+// (bostrot.html hard-codes its own Sennit tile, for example).
+const onSite = (site) => (p) => !p.sites || p.sites.includes(site);
+
+const renderFeatured = (projects) => projects
   .map((p) => {
     const live = repoByName.get(p.repo);
     const links = [
@@ -116,6 +120,9 @@ const featuredHtml = featured.projects
     </article>`;
   })
   .join('\n');
+const featuredHtml = renderFeatured(featured.projects.filter(onSite('erictrenkel')));
+const bostrotFeatured = featured.projects.filter(onSite('bostrot'));
+const bostrotFeaturedHtml = renderFeatured(bostrotFeatured);
 
 /* ---------- repo grid (everything not featured, min 2 stars) ---------- */
 
@@ -140,10 +147,11 @@ const reposHtml = gridRepos
   )
   .join('\n');
 
-/* ---------- combined download counter ---------- */
+/* ---------- download counter ----------
+   Release downloads only. Docker Hub pulls are shown on their own next to
+   it, so adding them in here would count them twice. */
 
-const totalDownloads =
-  (github.totals.releaseDownloads ?? 0) + (extras.docker?.totalPulls ?? 0);
+const totalDownloads = github.totals.releaseDownloads ?? 0;
 const totalDownloadsK = `${Math.floor(totalDownloads / 1000)}k`;
 
 /* ---------- experience (shared by index + CV) ---------- */
@@ -151,7 +159,8 @@ const totalDownloadsK = `${Math.floor(totalDownloads / 1000)}k`;
 const subContent = (s) =>
   s
     .replaceAll('{{TOTAL_STARS}}', fmt(Number(`${Math.floor(github.totals.stars / 100) * 100}`)))
-    .replaceAll('{{WSL_DOWNLOADS}}', fmt(Math.floor((github.releases?.['wslmanager']?.downloads ?? 0) / 1000) * 1000));
+    .replaceAll('{{WSL_DOWNLOADS}}', fmt(Math.floor((github.releases?.['wslmanager']?.downloads ?? 0) / 1000) * 1000))
+    .replaceAll('{{WSL_STARS}}', fmt(Math.floor((repoByName.get('wslmanager')?.stars ?? 0) / 100) * 100));
 
 const experienceHtml = experience.entries
   .map(
@@ -279,7 +288,7 @@ const jsonld = {
       author: { '@id': `${SITE_URL}#person` },
       inLanguage: 'en',
     },
-    ...featured.projects.map((p) => {
+    ...featured.projects.filter(onSite('erictrenkel')).map((p) => {
       const live = repoByName.get(p.repo);
       return {
         '@type': 'SoftwareSourceCode',
@@ -338,6 +347,7 @@ await writeFile(path.join(DIST, 'index.html'), html);
 let cvHtml = await readFile(path.join(ROOT, 'templates', 'cv.html'), 'utf8');
 cvHtml = cvHtml
   .replaceAll('{{CV_EXPERIENCE}}', cvExperienceHtml)
+  .replaceAll('{{DOCKER_PULLS}}', fmt(Math.floor((extras.docker?.totalPulls ?? 0) / 1000) * 1000))
   .replaceAll('{{TOTAL_DOWNLOADS}}', fmt(Math.floor(totalDownloads / 1000) * 1000))
   .replaceAll('{{TOTAL_STARS}}', fmt(Number(totalStarsRounded)))
   .replaceAll('{{YEARS_CODING}}', String(yearsCoding))
@@ -430,7 +440,7 @@ const bostrotJsonld = {
       operatingSystem: 'Android, iOS, Windows, macOS, Linux',
       author: { '@id': `${BOSTROT_URL}#org` },
     },
-    ...featured.projects.map((p) => {
+    ...bostrotFeatured.map((p) => {
       const live = repoByName.get(p.repo);
       return {
         '@type': 'SoftwareApplication',
@@ -457,7 +467,7 @@ bostrotHtml = bostrotHtml
   .replaceAll('{{JSONLD}}', `<script type="application/ld+json">${JSON.stringify(bostrotJsonld)}</script>`)
   .replaceAll('{{STATS}}', bostrotStatsHtml)
   .replaceAll('{{TOTAL_DOWNLOADS}}', fmt(Math.floor(totalDownloads / 1000) * 1000))
-  .replaceAll('{{FEATURED}}', featuredHtml)
+  .replaceAll('{{FEATURED}}', bostrotFeaturedHtml)
   .replaceAll('{{TOTAL_STARS}}', fmt(Number(totalStarsRounded)))
   .replaceAll('{{UPDATED}}', updated)
   .replaceAll('{{YEAR}}', String(new Date().getFullYear()));
@@ -524,6 +534,6 @@ for (const dist of [DIST, DIST_BOSTROT]) {
 }
 
 console.log(
-  `Built dist/: ${featured.projects.length} featured, ${gridRepos.length} grid repos, data from ${updated}.`
+  `Built dist/: ${featured.projects.filter(onSite('erictrenkel')).length} featured, ${gridRepos.length} grid repos, data from ${updated}.`
 );
-console.log(`Built dist-bostrot/: company page with ${featured.projects.length} products.`);
+console.log(`Built dist-bostrot/: company page with ${bostrotFeatured.length + 1} products.`);
