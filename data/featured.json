@@ -1,10 +1,10 @@
 {
-  "comment": "Curated blurbs for the featured project cards. Live numbers (stars, forks, language) are merged in from data/github.json at build time by scripts/build.mjs.",
+  "comment": "Curated blurbs for the featured project cards. Live numbers (stars, forks, language) are merged in from data/github.json at build time by scripts/build.mjs. An optional \"sites\" list limits a card to erictrenkel and/or bostrot (default: both).",
   "projects": [
     {
       "repo": "wslmanager",
       "title": "WSL Manager",
-      "blurb": "A Flutter/Dart GUI for managing WSL2 environments. 62+ releases shipped through the Microsoft Store, Winget, Scoop and Chocolatey, backed by a GitHub Actions CI/CD pipeline and localized into 9 languages. Includes a built-in MCP server exposing WSL environments to AI agents such as Claude Desktop, remote management over SSH, and running Docker images as WSL instances without a Docker installation.",
+      "blurb": "A Flutter/Dart app for managing WSL2 environments and, since 2.0, macOS virtual machines. 75+ releases shipped through the Microsoft Store, Winget, Scoop, Chocolatey and Homebrew, backed by a GitHub Actions CI/CD pipeline and localized into 9 languages. Includes a built-in MCP server that lets AI agents such as Claude Desktop manage environments, remote management over SSH, and running Docker images as WSL instances without a Docker installation.",
       "tags": ["Flutter", "Dart", "MCP", "CI/CD", "Microsoft Store"],
       "links": [
         { "label": "wslmanager.com", "url": "https://wslmanager.com" },
@@ -12,10 +12,27 @@
       ]
     },
     {
+      "repo": "sennit",
+      "title": "Sennit",
+      "sites": ["erictrenkel"],
+      "blurb": "All your chats (WhatsApp, Telegram, Signal and more) in one private inbox on your own Matrix server, with one merged thread per person. Built in Flutter on Matrix bridges, with on-device search and an embedded MCP server, plus optional AI help on the device or hosted in the EU. Available on the App Store, Google Play and desktop. Open source.",
+      "tags": ["Flutter", "Dart", "Matrix", "MCP", "Android", "iOS"],
+      "links": [
+        { "label": "sennit.app", "url": "https://sennit.app" }
+      ]
+    },
+    {
       "repo": "telegram-support-bot",
       "title": "Telegram & Signal Support Bot",
-      "blurb": "A TypeScript ticketing system with Docker deployment, Jest test coverage and SonarQube analysis, including optional LLM-based auto-responses. Survived several major migrations — including a full bot framework replacement — while preserving backward compatibility for existing deployments. Also operated as a hosted commercial service.",
+      "blurb": "A TypeScript ticketing system for Telegram and Signal, with Slack and Discord addons, Docker deployment, Jest test coverage, SonarQube analysis and optional LLM-based auto-responses. Open source since 2017, set up for paying clients since 2020 and run as the hosted service Botspace since 2022. Survived several major migrations, including a full bot framework replacement, while preserving backward compatibility for existing deployments.",
       "tags": ["TypeScript", "Docker", "Jest", "SonarQube", "LLM"],
+      "links": []
+    },
+    {
+      "repo": "mac-llm-finetune",
+      "title": "mac-llm-finetune",
+      "blurb": "Working scripts for adapting and evaluating a 35B mixture-of-experts model on a single Apple Silicon Mac with MLX: merging a published LoRA into a 4-bit build, paired benchmarks (tool calling, instruction following, coding, maths) with significance tests, and a LoRA coding fine-tune.",
+      "tags": ["Python", "MLX", "LoRA", "LLM", "Evaluation"],
       "links": []
     },
     {

@@ -32,13 +32,15 @@
     {
       "title": "Founder & Application Developer",
       "org": "Bostrot · self-employed",
-      "period": "Jan 2021 — today",
+      "period": "2017 — today",
       "bullets": [
-        "Founder of Bostrot, developing and commercially distributing developer tools with a combined {{TOTAL_STARS}}+ GitHub stars and an active user community.",
-        "WSL Manager — a Flutter/Dart GUI for managing WSL2 environments with {{WSL_DOWNLOADS}}+ downloads, shipped through the Microsoft Store, Winget, Scoop and Chocolatey, localized into 9 languages, with a built-in MCP server for AI agents such as Claude Desktop.",
-        "Telegram & Signal Support Bot — a TypeScript ticketing system with Docker deployment, also operated as a hosted commercial service.",
+        "Founder of Bostrot, developing and commercially distributing developer tools with a combined {{TOTAL_STARS}}+ GitHub stars and an active user community. Own products since 2017, client work since 2020, registered business since January 2021; open source since 2016.",
+        "WSL Manager — a Flutter/Dart app for managing WSL2 environments and macOS virtual machines with {{WSL_DOWNLOADS}}+ downloads and {{WSL_STARS}}+ GitHub stars, shipped through the Microsoft Store, Winget, Scoop, Chocolatey and Homebrew, localized into 9 languages, with a built-in MCP server for AI agents such as Claude Desktop.",
+        "Sennit — a privacy-first messenger that brings WhatsApp, Telegram, Signal and more into one inbox on the user's own Matrix server, released on the App Store, Google Play and desktop, with optional AI help on the device or hosted in the EU.",
+        "Telegram & Signal Support Bot — a TypeScript ticketing system with Docker deployment, open source since 2017, set up for paying clients since 2020 and run as the hosted service Botspace since 2022.",
         "PowerToys Run Winget Plugin — a C# plugin for Microsoft PowerToys enabling package search and installation.",
         "Published reusable open-source packages on pub.dev, including a Plausible Analytics client and a chunked downloader for Dart/Flutter.",
+        "mac-llm-finetune — scripts for adapting and evaluating a 35B mixture-of-experts LLM on a single Apple Silicon Mac with MLX, including paired benchmarks with significance tests.",
         "Own the full product lifecycle across all projects: architecture, implementation, release management, distribution, community support and monetization."
       ],
       "tags": ["Dart", "TypeScript", "C#", "Docker", "CI/CD", "GitHub Actions", "Open Source"]
