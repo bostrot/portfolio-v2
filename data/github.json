@@ -1,26 +1,26 @@
 {
-  "fetchedAt": "2026-12-14T22:40:14.702Z",
+  "fetchedAt": "2026-12-16T01:12:10.363Z",
   "profile": {
     "name": "Eric Trenkel",
     "login": "bostrot",
     "avatarUrl": "https://avatars.githubusercontent.com/u/7342321?v=4",
     "url": "https://github.com/bostrot",
-    "followers": 174,
+    "followers": 175,
     "publicRepos": 73
   },
   "totals": {
-    "stars": 5214,
-    "forks": 466,
+    "stars": 5217,
+    "forks": 467,
     "repos": 47,
     "firstRepoCreatedAt": "2016-02-03T09:31:29Z",
-    "releaseDownloads": 195094
+    "releaseDownloads": 195845
   },
   "releases": {
     "wslmanager": {
-      "count": 78,
-      "downloads": 182667,
-      "latestTag": "v2.8.1",
-      "latestAt": "2026-12-11"
+      "count": 79,
+      "downloads": 183417,
+      "latestTag": "v2.8.2",
+      "latestAt": "2026-12-15"
     },
     "telegram-support-bot": {
       "count": 20,
@@ -30,7 +30,7 @@
     },
     "PowerToysRunPluginWinget": {
       "count": 9,
-      "downloads": 12427,
+      "downloads": 12428,
       "latestTag": "v1.3.0",
       "latestAt": "2024-05-30"
     }
@@ -41,7 +41,7 @@
       "description": "GUI for the Windows Subsystem for Linux — and native Linux/macOS VMs on Mac. Install, back up, move and configure distros without CLI flags; AI assistant with tools, MCP server for agents, remote WSL over SSH.",
       "url": "https://github.com/bostrot/wslmanager",
       "homepage": "https://wslmanager.com",
-      "stars": 4103,
+      "stars": 4105,
       "forks": 188,
       "language": "Dart",
       "topics": [
@@ -63,7 +63,7 @@
         "wsl",
         "wsl2"
       ],
-      "pushedAt": "2026-12-14T04:06:32Z"
+      "pushedAt": "2026-12-15T16:49:25Z"
     },
     {
       "name": "telegram-support-bot",
@@ -71,7 +71,7 @@
       "url": "https://github.com/bostrot/telegram-support-bot",
       "homepage": "https://botspace.bostrot.com",
       "stars": 618,
-      "forks": 206,
+      "forks": 207,
       "language": "TypeScript",
       "topics": [
         "bot",
@@ -85,7 +85,7 @@
         "ticketing",
         "ticketing-system"
       ],
-      "pushedAt": "2026-12-14T03:04:54Z"
+      "pushedAt": "2026-12-15T03:05:10Z"
     },
     {
       "name": "PowerToysRunPluginWinget",
@@ -104,7 +104,7 @@
         "winget-cli",
         "wingetui"
       ],
-      "pushedAt": "2026-12-14T14:52:45Z"
+      "pushedAt": "2026-12-15T19:53:18Z"
     },
     {
       "name": "flutter_android_pip",
@@ -165,6 +165,17 @@
       "pushedAt": "2020-12-30T11:52:01Z"
     },
     {
+      "name": "sennit",
+      "description": "Every conversation, one thread. Self-hosted unified messenger for Matrix + mautrix bridges.",
+      "url": "https://github.com/bostrot/sennit",
+      "homepage": "https://sennit.app",
+      "stars": 12,
+      "forks": 1,
+      "language": "Dart",
+      "topics": [],
+      "pushedAt": "2026-12-16T00:48:14Z"
+    },
+    {
       "name": "portfolio",
       "description": "Clean HTML5 & CSS portfolio site",
       "url": "https://github.com/bostrot/portfolio",
@@ -179,17 +190,6 @@
         "website"
       ],
       "pushedAt": "2026-08-30T11:02:47Z"
-    },
-    {
-      "name": "sennit",
-      "description": "Every conversation, one thread. Self-hosted unified messenger for Matrix + mautrix bridges.",
-      "url": "https://github.com/bostrot/sennit",
-      "homepage": "https://sennit.app",
-      "stars": 11,
-      "forks": 1,
-      "language": "Dart",
-      "topics": [],
-      "pushedAt": "2026-12-14T18:48:25Z"
     },
     {
       "name": "cloudflare-stream-uploader",
@@ -365,7 +365,7 @@
       "forks": 0,
       "language": null,
       "topics": [],
-      "pushedAt": "2026-12-13T19:56:58Z"
+      "pushedAt": "2026-12-15T22:15:37Z"
     },
     {
       "name": "bostrot.pro",
@@ -431,7 +431,7 @@
       "forks": 0,
       "language": "Ruby",
       "topics": [],
-      "pushedAt": "2026-12-11T23:37:29Z"
+      "pushedAt": "2026-12-15T16:59:48Z"
     },
     {
       "name": "lasercut-browser",
@@ -519,7 +519,7 @@
       "forks": 0,
       "language": "HTML",
       "topics": [],
-      "pushedAt": "2026-12-13T19:56:09Z"
+      "pushedAt": "2026-12-15T22:15:14Z"
     },
     {
       "name": "ResilioBridge",
@@ -552,7 +552,7 @@
       "forks": 0,
       "language": "HTML",
       "topics": [],
-      "pushedAt": "2026-12-12T21:26:27Z"
+      "pushedAt": "2026-12-15T17:46:23Z"
     },
     {
       "name": "senpaiclub",
