@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-12-19T10:46:33.034Z",
+  "fetchedAt": "2026-12-20T10:50:25.935Z",
   "docker": {
-    "totalPulls": 51127,
+    "totalPulls": 51155,
     "repos": {
-      "gitlab-runner": 23513,
+      "gitlab-runner": 23515,
       "ghost-buster": 680,
-      "ghost-static-site-generator": 3599,
-      "plausible": 862,
+      "ghost-static-site-generator": 3601,
+      "plausible": 863,
       "who-crawler-dependencies": 425,
-      "telegram-support-bot": 11139,
-      "openvpn-client": 924,
+      "telegram-support-bot": 11151,
+      "openvpn-client": 925,
       "openconnect-client": 956,
-      "telegram-send-crawler": 891,
+      "telegram-send-crawler": 893,
       "flutter": 272,
       "ncftp": 569,
       "frigate-wheels": 155,
       "caddy": 239,
-      "protonmail-bridge": 2184,
-      "bridge-manager": 1679,
-      "paperless-mcp": 602,
+      "protonmail-bridge": 2187,
+      "bridge-manager": 1682,
+      "paperless-mcp": 604,
       "mautrix-mattermost": 1268,
       "maestro": 423,
       "paseo": 503,
@@ -38,7 +38,7 @@
     "packages": {
       "plausible_analytics": {
         "likes": 17,
-        "downloads30d": 2814
+        "downloads30d": 2908
       },
       "chunked_downloader": {
         "likes": 7,
