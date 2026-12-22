@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-12-21T12:59:07.091Z",
+  "fetchedAt": "2026-12-22T12:42:09.339Z",
   "profile": {
     "name": "Eric Trenkel",
     "login": "bostrot",
     "avatarUrl": "https://avatars.githubusercontent.com/u/7342321?v=4",
     "url": "https://github.com/bostrot",
     "followers": 174,
-    "publicRepos": 73
+    "publicRepos": 84
   },
   "totals": {
-    "stars": 5222,
+    "stars": 5223,
     "forks": 468,
     "repos": 47,
     "firstRepoCreatedAt": "2016-02-03T09:31:29Z",
-    "releaseDownloads": 198749
+    "releaseDownloads": 199171
   },
   "releases": {
     "wslmanager": {
       "count": 80,
-      "downloads": 186306,
+      "downloads": 186727,
       "latestTag": "v2.8.3",
       "latestAt": "2026-12-18"
     },
@@ -30,7 +30,7 @@
     },
     "PowerToysRunPluginWinget": {
       "count": 9,
-      "downloads": 12443,
+      "downloads": 12444,
       "latestTag": "v1.3.0",
       "latestAt": "2024-05-30"
     }
@@ -41,7 +41,7 @@
       "description": "GUI for the Windows Subsystem for Linux — and native Linux/macOS VMs on Mac. Install, back up, move and configure distros without CLI flags; AI assistant with tools, MCP server for agents, remote WSL over SSH.",
       "url": "https://github.com/bostrot/wslmanager",
       "homepage": "https://wslmanager.com",
-      "stars": 4109,
+      "stars": 4110,
       "forks": 188,
       "language": "Dart",
       "topics": [
@@ -63,7 +63,7 @@
         "wsl",
         "wsl2"
       ],
-      "pushedAt": "2026-12-21T06:24:19Z"
+      "pushedAt": "2026-12-22T04:17:48Z"
     },
     {
       "name": "telegram-support-bot",
@@ -85,7 +85,7 @@
         "ticketing",
         "ticketing-system"
       ],
-      "pushedAt": "2026-12-21T06:17:46Z"
+      "pushedAt": "2026-12-22T03:05:07Z"
     },
     {
       "name": "PowerToysRunPluginWinget",
@@ -104,7 +104,7 @@
         "winget-cli",
         "wingetui"
       ],
-      "pushedAt": "2026-12-21T06:17:33Z"
+      "pushedAt": "2026-12-22T07:02:55Z"
     },
     {
       "name": "flutter_android_pip",
@@ -129,8 +129,26 @@
       "stars": 14,
       "forks": 2,
       "language": "Dart",
-      "topics": [],
-      "pushedAt": "2026-12-21T06:19:01Z"
+      "topics": [
+        "android",
+        "bridges",
+        "e2ee",
+        "flutter",
+        "ios",
+        "linux",
+        "local-ai",
+        "macos",
+        "matrix",
+        "matrix-client",
+        "mautrix",
+        "messenger",
+        "open-source",
+        "privacy",
+        "self-hosted",
+        "unified-inbox",
+        "windows"
+      ],
+      "pushedAt": "2026-12-22T07:42:22Z"
     },
     {
       "name": "wsl-scripts",
@@ -291,7 +309,7 @@
       "forks": 2,
       "language": "Go",
       "topics": [],
-      "pushedAt": "2026-12-19T19:38:33Z"
+      "pushedAt": "2026-12-21T16:09:41Z"
     },
     {
       "name": "flutter_applovin",
@@ -365,7 +383,7 @@
       "forks": 0,
       "language": null,
       "topics": [],
-      "pushedAt": "2026-12-20T10:51:31Z"
+      "pushedAt": "2026-12-21T12:59:53Z"
     },
     {
       "name": "bostrot.pro",
@@ -431,7 +449,7 @@
       "forks": 0,
       "language": "Ruby",
       "topics": [],
-      "pushedAt": "2026-12-21T06:41:18Z"
+      "pushedAt": "2026-12-22T02:19:33Z"
     },
     {
       "name": "lasercut-browser",
@@ -519,7 +537,7 @@
       "forks": 0,
       "language": "HTML",
       "topics": [],
-      "pushedAt": "2026-12-20T10:50:27Z"
+      "pushedAt": "2026-12-21T12:59:09Z"
     },
     {
       "name": "ResilioBridge",
@@ -552,7 +570,7 @@
       "forks": 0,
       "language": "HTML",
       "topics": [],
-      "pushedAt": "2026-12-15T17:46:23Z"
+      "pushedAt": "2026-12-22T07:03:31Z"
     },
     {
       "name": "senpaiclub",
