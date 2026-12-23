@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T12:42:09.339Z",
+  "fetchedAt": "2026-12-23T12:19:13.130Z",
   "profile": {
     "name": "Eric Trenkel",
     "login": "bostrot",
@@ -9,16 +9,16 @@
     "publicRepos": 84
   },
   "totals": {
-    "stars": 5223,
-    "forks": 468,
+    "stars": 5225,
+    "forks": 469,
     "repos": 47,
     "firstRepoCreatedAt": "2016-02-03T09:31:29Z",
-    "releaseDownloads": 199171
+    "releaseDownloads": 199466
   },
   "releases": {
     "wslmanager": {
       "count": 80,
-      "downloads": 186727,
+      "downloads": 187022,
       "latestTag": "v2.8.3",
       "latestAt": "2026-12-18"
     },
@@ -41,7 +41,7 @@
       "description": "GUI for the Windows Subsystem for Linux — and native Linux/macOS VMs on Mac. Install, back up, move and configure distros without CLI flags; AI assistant with tools, MCP server for agents, remote WSL over SSH.",
       "url": "https://github.com/bostrot/wslmanager",
       "homepage": "https://wslmanager.com",
-      "stars": 4110,
+      "stars": 4109,
       "forks": 188,
       "language": "Dart",
       "topics": [
@@ -63,7 +63,7 @@
         "wsl",
         "wsl2"
       ],
-      "pushedAt": "2026-12-22T04:17:48Z"
+      "pushedAt": "2026-12-23T04:10:04Z"
     },
     {
       "name": "telegram-support-bot",
@@ -71,7 +71,7 @@
       "url": "https://github.com/bostrot/telegram-support-bot",
       "homepage": "https://botspace.bostrot.com",
       "stars": 617,
-      "forks": 207,
+      "forks": 208,
       "language": "TypeScript",
       "topics": [
         "bot",
@@ -85,7 +85,7 @@
         "ticketing",
         "ticketing-system"
       ],
-      "pushedAt": "2026-12-22T03:05:07Z"
+      "pushedAt": "2026-12-23T03:06:37Z"
     },
     {
       "name": "PowerToysRunPluginWinget",
@@ -104,29 +104,14 @@
         "winget-cli",
         "wingetui"
       ],
-      "pushedAt": "2026-12-22T07:02:55Z"
-    },
-    {
-      "name": "flutter_android_pip",
-      "description": "Simple Flutter plugin for Android picture in picture mode.",
-      "url": "https://github.com/bostrot/flutter_android_pip",
-      "homepage": null,
-      "stars": 15,
-      "forks": 14,
-      "language": "Dart",
-      "topics": [
-        "flutter",
-        "pip",
-        "plugin"
-      ],
-      "pushedAt": "2020-04-29T22:43:51Z"
+      "pushedAt": "2026-12-23T06:30:52Z"
     },
     {
       "name": "sennit",
       "description": "Every conversation, one thread. Self-hosted unified messenger for Matrix + mautrix bridges.",
       "url": "https://github.com/bostrot/sennit",
       "homepage": "https://sennit.app",
-      "stars": 14,
+      "stars": 16,
       "forks": 2,
       "language": "Dart",
       "topics": [
@@ -148,7 +133,22 @@
         "unified-inbox",
         "windows"
       ],
-      "pushedAt": "2026-12-22T07:42:22Z"
+      "pushedAt": "2026-12-23T03:18:21Z"
+    },
+    {
+      "name": "flutter_android_pip",
+      "description": "Simple Flutter plugin for Android picture in picture mode.",
+      "url": "https://github.com/bostrot/flutter_android_pip",
+      "homepage": null,
+      "stars": 15,
+      "forks": 14,
+      "language": "Dart",
+      "topics": [
+        "flutter",
+        "pip",
+        "plugin"
+      ],
+      "pushedAt": "2020-04-29T22:43:51Z"
     },
     {
       "name": "wsl-scripts",
@@ -225,7 +225,7 @@
       "description": "Local Home Assistant integration for the 2easy DX482 video doorbell (door control, RTSP video, ring detection)",
       "url": "https://github.com/bostrot/hacs-dx482-doorbell",
       "homepage": null,
-      "stars": 7,
+      "stars": 8,
       "forks": 1,
       "language": "Python",
       "topics": [
@@ -309,7 +309,7 @@
       "forks": 2,
       "language": "Go",
       "topics": [],
-      "pushedAt": "2026-12-21T16:09:41Z"
+      "pushedAt": "2026-12-22T16:55:22Z"
     },
     {
       "name": "flutter_applovin",
@@ -383,7 +383,7 @@
       "forks": 0,
       "language": null,
       "topics": [],
-      "pushedAt": "2026-12-21T12:59:53Z"
+      "pushedAt": "2026-12-22T12:42:49Z"
     },
     {
       "name": "bostrot.pro",
@@ -449,7 +449,7 @@
       "forks": 0,
       "language": "Ruby",
       "topics": [],
-      "pushedAt": "2026-12-22T02:19:33Z"
+      "pushedAt": "2026-12-22T22:01:05Z"
     },
     {
       "name": "lasercut-browser",
@@ -537,7 +537,7 @@
       "forks": 0,
       "language": "HTML",
       "topics": [],
-      "pushedAt": "2026-12-21T12:59:09Z"
+      "pushedAt": "2026-12-22T12:42:11Z"
     },
     {
       "name": "ResilioBridge",
@@ -570,7 +570,7 @@
       "forks": 0,
       "language": "HTML",
       "topics": [],
-      "pushedAt": "2026-12-22T07:03:31Z"
+      "pushedAt": "2026-12-22T17:50:05Z"
     },
     {
       "name": "senpaiclub",
