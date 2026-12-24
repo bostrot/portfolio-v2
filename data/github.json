@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T12:19:13.130Z",
+  "fetchedAt": "2026-12-24T12:28:08.708Z",
   "profile": {
     "name": "Eric Trenkel",
     "login": "bostrot",
@@ -9,16 +9,16 @@
     "publicRepos": 84
   },
   "totals": {
-    "stars": 5225,
+    "stars": 5228,
     "forks": 469,
     "repos": 47,
     "firstRepoCreatedAt": "2016-02-03T09:31:29Z",
-    "releaseDownloads": 199466
+    "releaseDownloads": 199685
   },
   "releases": {
     "wslmanager": {
       "count": 80,
-      "downloads": 187022,
+      "downloads": 187240,
       "latestTag": "v2.8.3",
       "latestAt": "2026-12-18"
     },
@@ -30,7 +30,7 @@
     },
     "PowerToysRunPluginWinget": {
       "count": 9,
-      "downloads": 12444,
+      "downloads": 12445,
       "latestTag": "v1.3.0",
       "latestAt": "2024-05-30"
     }
@@ -41,7 +41,7 @@
       "description": "GUI for the Windows Subsystem for Linux — and native Linux/macOS VMs on Mac. Install, back up, move and configure distros without CLI flags; AI assistant with tools, MCP server for agents, remote WSL over SSH.",
       "url": "https://github.com/bostrot/wslmanager",
       "homepage": "https://wslmanager.com",
-      "stars": 4109,
+      "stars": 4111,
       "forks": 188,
       "language": "Dart",
       "topics": [
@@ -63,7 +63,7 @@
         "wsl",
         "wsl2"
       ],
-      "pushedAt": "2026-12-23T04:10:04Z"
+      "pushedAt": "2026-12-24T04:06:31Z"
     },
     {
       "name": "telegram-support-bot",
@@ -85,7 +85,7 @@
         "ticketing",
         "ticketing-system"
       ],
-      "pushedAt": "2026-12-23T03:06:37Z"
+      "pushedAt": "2026-12-24T07:00:39Z"
     },
     {
       "name": "PowerToysRunPluginWinget",
@@ -104,14 +104,14 @@
         "winget-cli",
         "wingetui"
       ],
-      "pushedAt": "2026-12-23T06:30:52Z"
+      "pushedAt": "2026-12-24T06:41:27Z"
     },
     {
       "name": "sennit",
       "description": "Every conversation, one thread. Self-hosted unified messenger for Matrix + mautrix bridges.",
       "url": "https://github.com/bostrot/sennit",
       "homepage": "https://sennit.app",
-      "stars": 16,
+      "stars": 17,
       "forks": 2,
       "language": "Dart",
       "topics": [
@@ -133,7 +133,7 @@
         "unified-inbox",
         "windows"
       ],
-      "pushedAt": "2026-12-23T03:18:21Z"
+      "pushedAt": "2026-12-24T02:48:01Z"
     },
     {
       "name": "flutter_android_pip",
@@ -383,7 +383,7 @@
       "forks": 0,
       "language": null,
       "topics": [],
-      "pushedAt": "2026-12-22T12:42:49Z"
+      "pushedAt": "2026-12-23T12:20:16Z"
     },
     {
       "name": "bostrot.pro",
@@ -449,7 +449,7 @@
       "forks": 0,
       "language": "Ruby",
       "topics": [],
-      "pushedAt": "2026-12-22T22:01:05Z"
+      "pushedAt": "2026-12-23T23:03:56Z"
     },
     {
       "name": "lasercut-browser",
@@ -537,7 +537,7 @@
       "forks": 0,
       "language": "HTML",
       "topics": [],
-      "pushedAt": "2026-12-22T12:42:11Z"
+      "pushedAt": "2026-12-23T12:19:15Z"
     },
     {
       "name": "ResilioBridge",
