@@ -1,38 +1,38 @@
 {
-  "fetchedAt": "2026-12-25T12:13:44.357Z",
+  "fetchedAt": "2026-12-26T11:41:30.109Z",
   "profile": {
     "name": "Eric Trenkel",
     "login": "bostrot",
     "avatarUrl": "https://avatars.githubusercontent.com/u/7342321?v=4",
     "url": "https://github.com/bostrot",
     "followers": 174,
-    "publicRepos": 84
+    "publicRepos": 85
   },
   "totals": {
-    "stars": 5229,
+    "stars": 5233,
     "forks": 469,
-    "repos": 47,
+    "repos": 48,
     "firstRepoCreatedAt": "2016-02-03T09:31:29Z",
-    "releaseDownloads": 199896
+    "releaseDownloads": 200172
   },
   "releases": {
     "wslmanager": {
       "count": 80,
-      "downloads": 187450,
+      "downloads": 187688,
       "latestTag": "v2.8.3",
       "latestAt": "2026-12-18"
     },
     "telegram-support-bot": {
-      "count": 21,
+      "count": 22,
       "downloads": 0,
-      "latestTag": "v6.3.0",
-      "latestAt": "2026-12-18"
+      "latestTag": "v6.4.0",
+      "latestAt": "2026-12-25"
     },
     "PowerToysRunPluginWinget": {
-      "count": 9,
-      "downloads": 12446,
-      "latestTag": "v1.3.0",
-      "latestAt": "2024-05-30"
+      "count": 10,
+      "downloads": 12484,
+      "latestTag": "v1.4.0",
+      "latestAt": "2026-12-25"
     }
   },
   "repos": [
@@ -63,7 +63,7 @@
         "wsl",
         "wsl2"
       ],
-      "pushedAt": "2026-12-24T04:06:31Z"
+      "pushedAt": "2026-12-26T01:47:38Z"
     },
     {
       "name": "telegram-support-bot",
@@ -85,7 +85,7 @@
         "ticketing",
         "ticketing-system"
       ],
-      "pushedAt": "2026-12-25T10:42:55Z"
+      "pushedAt": "2026-12-25T23:52:52Z"
     },
     {
       "name": "PowerToysRunPluginWinget",
@@ -104,14 +104,14 @@
         "winget-cli",
         "wingetui"
       ],
-      "pushedAt": "2026-12-25T06:57:23Z"
+      "pushedAt": "2026-12-26T06:36:54Z"
     },
     {
       "name": "sennit",
       "description": "Every conversation, one thread. Self-hosted unified messenger for Matrix + mautrix bridges.",
       "url": "https://github.com/bostrot/sennit",
       "homepage": "https://sennit.app",
-      "stars": 17,
+      "stars": 20,
       "forks": 2,
       "language": "Dart",
       "topics": [
@@ -133,7 +133,7 @@
         "unified-inbox",
         "windows"
       ],
-      "pushedAt": "2026-12-25T12:04:17Z"
+      "pushedAt": "2026-12-26T09:40:09Z"
     },
     {
       "name": "flutter_android_pip",
@@ -309,7 +309,7 @@
       "forks": 2,
       "language": "Go",
       "topics": [],
-      "pushedAt": "2026-12-22T16:55:22Z"
+      "pushedAt": "2026-12-26T09:01:04Z"
     },
     {
       "name": "flutter_applovin",
@@ -332,6 +332,22 @@
       "language": "Dockerfile",
       "topics": [],
       "pushedAt": "2019-09-12T12:48:36Z"
+    },
+    {
+      "name": "mautrix-kleinanzeigen",
+      "description": "A Matrix-Kleinanzeigen bridge (mautrix-go bridgev2): Kleinanzeigen chats in Matrix",
+      "url": "https://github.com/bostrot/mautrix-kleinanzeigen",
+      "homepage": null,
+      "stars": 1,
+      "forks": 0,
+      "language": "Go",
+      "topics": [
+        "bridge",
+        "kleinanzeigen",
+        "matrix",
+        "mautrix"
+      ],
+      "pushedAt": "2026-12-10T17:05:01Z"
     },
     {
       "name": "wahlapp",
@@ -383,7 +399,7 @@
       "forks": 0,
       "language": null,
       "topics": [],
-      "pushedAt": "2026-12-24T12:28:51Z"
+      "pushedAt": "2026-12-25T12:14:23Z"
     },
     {
       "name": "bostrot.pro",
@@ -449,7 +465,30 @@
       "forks": 0,
       "language": "Ruby",
       "topics": [],
-      "pushedAt": "2026-12-25T02:40:21Z"
+      "pushedAt": "2026-12-26T04:38:15Z"
+    },
+    {
+      "name": "labelfink",
+      "description": "Type it, print it, stick it. Open source label app for the NELKO P21. Offline, no account.",
+      "url": "https://github.com/bostrot/labelfink",
+      "homepage": null,
+      "stars": 0,
+      "forks": 0,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "bluetooth-le",
+        "flutter",
+        "ios",
+        "label-maker",
+        "label-printer",
+        "nelko-p21",
+        "offline",
+        "open-source",
+        "privacy",
+        "thermal-printer"
+      ],
+      "pushedAt": "2026-12-26T00:37:07Z"
     },
     {
       "name": "lasercut-browser",
@@ -491,22 +530,6 @@
       "pushedAt": "2026-12-14T16:01:38Z"
     },
     {
-      "name": "mautrix-kleinanzeigen",
-      "description": "A Matrix-Kleinanzeigen bridge (mautrix-go bridgev2): Kleinanzeigen chats in Matrix",
-      "url": "https://github.com/bostrot/mautrix-kleinanzeigen",
-      "homepage": null,
-      "stars": 0,
-      "forks": 0,
-      "language": "Go",
-      "topics": [
-        "bridge",
-        "kleinanzeigen",
-        "matrix",
-        "mautrix"
-      ],
-      "pushedAt": "2026-12-10T17:05:01Z"
-    },
-    {
       "name": "packages-repo",
       "description": "Automatic upgraded packages for some package managers",
       "url": "https://github.com/bostrot/packages-repo",
@@ -537,7 +560,7 @@
       "forks": 0,
       "language": "HTML",
       "topics": [],
-      "pushedAt": "2026-12-24T12:28:10Z"
+      "pushedAt": "2026-12-25T12:13:46Z"
     },
     {
       "name": "ResilioBridge",
@@ -570,7 +593,7 @@
       "forks": 0,
       "language": "HTML",
       "topics": [],
-      "pushedAt": "2026-12-22T17:50:05Z"
+      "pushedAt": "2026-12-26T09:02:49Z"
     },
     {
       "name": "senpaiclub",
