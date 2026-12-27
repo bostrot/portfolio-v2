@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T11:41:30.109Z",
+  "fetchedAt": "2026-12-27T11:48:10.448Z",
   "profile": {
     "name": "Eric Trenkel",
     "login": "bostrot",
@@ -9,16 +9,16 @@
     "publicRepos": 85
   },
   "totals": {
-    "stars": 5233,
-    "forks": 469,
+    "stars": 5234,
+    "forks": 470,
     "repos": 48,
     "firstRepoCreatedAt": "2016-02-03T09:31:29Z",
-    "releaseDownloads": 200172
+    "releaseDownloads": 200506
   },
   "releases": {
     "wslmanager": {
       "count": 80,
-      "downloads": 187688,
+      "downloads": 188014,
       "latestTag": "v2.8.3",
       "latestAt": "2026-12-18"
     },
@@ -30,7 +30,7 @@
     },
     "PowerToysRunPluginWinget": {
       "count": 10,
-      "downloads": 12484,
+      "downloads": 12492,
       "latestTag": "v1.4.0",
       "latestAt": "2026-12-25"
     }
@@ -41,7 +41,7 @@
       "description": "GUI for the Windows Subsystem for Linux — and native Linux/macOS VMs on Mac. Install, back up, move and configure distros without CLI flags; AI assistant with tools, MCP server for agents, remote WSL over SSH.",
       "url": "https://github.com/bostrot/wslmanager",
       "homepage": "https://wslmanager.com",
-      "stars": 4112,
+      "stars": 4113,
       "forks": 188,
       "language": "Dart",
       "topics": [
@@ -63,7 +63,7 @@
         "wsl",
         "wsl2"
       ],
-      "pushedAt": "2026-12-26T01:47:38Z"
+      "pushedAt": "2026-12-26T13:33:08Z"
     },
     {
       "name": "telegram-support-bot",
@@ -71,7 +71,7 @@
       "url": "https://github.com/bostrot/telegram-support-bot",
       "homepage": "https://botspace.bostrot.com",
       "stars": 617,
-      "forks": 208,
+      "forks": 209,
       "language": "TypeScript",
       "topics": [
         "bot",
@@ -85,7 +85,7 @@
         "ticketing",
         "ticketing-system"
       ],
-      "pushedAt": "2026-12-25T23:52:52Z"
+      "pushedAt": "2026-12-27T11:00:01Z"
     },
     {
       "name": "PowerToysRunPluginWinget",
@@ -104,7 +104,7 @@
         "winget-cli",
         "wingetui"
       ],
-      "pushedAt": "2026-12-26T06:36:54Z"
+      "pushedAt": "2026-12-27T06:31:54Z"
     },
     {
       "name": "sennit",
@@ -133,7 +133,7 @@
         "unified-inbox",
         "windows"
       ],
-      "pushedAt": "2026-12-26T09:40:09Z"
+      "pushedAt": "2026-12-27T09:33:33Z"
     },
     {
       "name": "flutter_android_pip",
@@ -399,7 +399,7 @@
       "forks": 0,
       "language": null,
       "topics": [],
-      "pushedAt": "2026-12-25T12:14:23Z"
+      "pushedAt": "2026-12-26T11:42:05Z"
     },
     {
       "name": "bostrot.pro",
@@ -465,7 +465,7 @@
       "forks": 0,
       "language": "Ruby",
       "topics": [],
-      "pushedAt": "2026-12-26T04:38:15Z"
+      "pushedAt": "2026-12-26T22:50:13Z"
     },
     {
       "name": "labelfink",
@@ -560,7 +560,7 @@
       "forks": 0,
       "language": "HTML",
       "topics": [],
-      "pushedAt": "2026-12-25T12:13:46Z"
+      "pushedAt": "2026-12-26T11:41:31Z"
     },
     {
       "name": "ResilioBridge",
