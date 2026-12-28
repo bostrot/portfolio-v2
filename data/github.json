@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T11:48:10.448Z",
+  "fetchedAt": "2026-12-28T14:18:11.414Z",
   "profile": {
     "name": "Eric Trenkel",
     "login": "bostrot",
@@ -9,24 +9,24 @@
     "publicRepos": 85
   },
   "totals": {
-    "stars": 5234,
+    "stars": 5238,
     "forks": 470,
     "repos": 48,
     "firstRepoCreatedAt": "2016-02-03T09:31:29Z",
-    "releaseDownloads": 200506
+    "releaseDownloads": 200741
   },
   "releases": {
     "wslmanager": {
       "count": 80,
-      "downloads": 188014,
+      "downloads": 188249,
       "latestTag": "v2.8.3",
       "latestAt": "2026-12-18"
     },
     "telegram-support-bot": {
-      "count": 22,
+      "count": 24,
       "downloads": 0,
-      "latestTag": "v6.4.0",
-      "latestAt": "2026-12-25"
+      "latestTag": "v7.0.1",
+      "latestAt": "2026-12-27"
     },
     "PowerToysRunPluginWinget": {
       "count": 10,
@@ -41,7 +41,7 @@
       "description": "GUI for the Windows Subsystem for Linux — and native Linux/macOS VMs on Mac. Install, back up, move and configure distros without CLI flags; AI assistant with tools, MCP server for agents, remote WSL over SSH.",
       "url": "https://github.com/bostrot/wslmanager",
       "homepage": "https://wslmanager.com",
-      "stars": 4113,
+      "stars": 4116,
       "forks": 188,
       "language": "Dart",
       "topics": [
@@ -63,7 +63,7 @@
         "wsl",
         "wsl2"
       ],
-      "pushedAt": "2026-12-26T13:33:08Z"
+      "pushedAt": "2026-12-28T04:10:44Z"
     },
     {
       "name": "telegram-support-bot",
@@ -85,7 +85,7 @@
         "ticketing",
         "ticketing-system"
       ],
-      "pushedAt": "2026-12-27T11:00:01Z"
+      "pushedAt": "2026-12-28T03:06:07Z"
     },
     {
       "name": "PowerToysRunPluginWinget",
@@ -104,14 +104,14 @@
         "winget-cli",
         "wingetui"
       ],
-      "pushedAt": "2026-12-27T06:31:54Z"
+      "pushedAt": "2026-12-28T07:24:51Z"
     },
     {
       "name": "sennit",
-      "description": "Every conversation, one thread. Self-hosted unified messenger for Matrix + mautrix bridges.",
+      "description": "All your chats in one app, with an assistant that keeps track. Open-source messenger for Matrix and mautrix bridges, on your own server if you like.",
       "url": "https://github.com/bostrot/sennit",
       "homepage": "https://sennit.app",
-      "stars": 20,
+      "stars": 21,
       "forks": 2,
       "language": "Dart",
       "topics": [
@@ -133,7 +133,7 @@
         "unified-inbox",
         "windows"
       ],
-      "pushedAt": "2026-12-27T09:33:33Z"
+      "pushedAt": "2026-12-28T14:03:14Z"
     },
     {
       "name": "flutter_android_pip",
@@ -236,7 +236,7 @@
         "hacs-integration",
         "home-assistant"
       ],
-      "pushedAt": "2026-09-23T20:35:40Z"
+      "pushedAt": "2026-12-28T11:21:28Z"
     },
     {
       "name": "steam_keys_activator",
@@ -399,7 +399,7 @@
       "forks": 0,
       "language": null,
       "topics": [],
-      "pushedAt": "2026-12-26T11:42:05Z"
+      "pushedAt": "2026-12-28T13:14:19Z"
     },
     {
       "name": "bostrot.pro",
@@ -560,7 +560,7 @@
       "forks": 0,
       "language": "HTML",
       "topics": [],
-      "pushedAt": "2026-12-26T11:41:31Z"
+      "pushedAt": "2026-12-28T13:13:11Z"
     },
     {
       "name": "ResilioBridge",
@@ -593,7 +593,7 @@
       "forks": 0,
       "language": "HTML",
       "topics": [],
-      "pushedAt": "2026-12-26T09:02:49Z"
+      "pushedAt": "2026-12-28T09:59:48Z"
     },
     {
       "name": "senpaiclub",
