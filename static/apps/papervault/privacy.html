@@ -5,7 +5,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description"
-        content="Privacy policy for Papervault, a local-first document archive that collects no data: no account, no analytics, no developer-operated servers.">
+        content="Privacy policy for Papervault, a local-first document archive: no account with us, no advertising, no servers of ours.">
     <meta name="author" content="Eric Trenkel">
     <title>Papervault — Privacy Policy</title>
     <link rel="shortcut icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -124,7 +124,7 @@
     <header>
         <div class="wrap">
             <h1>Papervault — Privacy Policy</h1>
-            <p>Effective 28 December 2026</p>
+            <p>Effective 29 December 2026</p>
         </div>
     </header>
 
@@ -133,20 +133,24 @@
             <div class="lede">
                 <p><strong>Papervault is a document archive that lives on your device. It is built so that the
                         developer of Papervault <em>cannot</em> see your documents.</strong> There is no
-                    Papervault cloud, no account with us, and no telemetry. The app talks only to storage you
-                    configure.</p>
+                    Papervault cloud and no account with us. The app talks to storage and servers you set up, and
+                    to services you switch on. It downloads its AI models only when you choose them. There is one
+                    exception: on Android, iPhone and iPad, Google's ML Kit reads text and codes. It works on your
+                    device and does not send your papers to Google, but it sends Google technical data, such as
+                    the device model, the app version, an ID for the installation, and how it is used.</p>
             </div>
 
             <h2>What Papervault collects</h2>
-            <p>Nothing. The app contains no analytics, no crash reporting service, no advertising SDKs, and no
-                tracking of any kind. The developer operates no server that the app talks to.</p>
+            <p>We collect nothing. The app has no advertising and no analytics of our own. The developer operates
+                no server that the app talks to. Google's ML Kit, described above, sends technical data to
+                Google.</p>
 
             <h2>Where your data lives</h2>
             <p>Your documents, the text recognised from them, and everything derived from them — the search
                 index, the embeddings, the filing suggestions — are stored on your device. Text recognition,
                 search and the on-device AI models all run locally.</p>
 
-            <h2>What leaves your device, and only if you set it up</h2>
+            <h2>What leaves your device if you set it up</h2>
             <ul>
                 <li><strong>Sync to storage you own.</strong> If you connect a backend — Proton Drive, S3,
                     WebDAV, SFTP, Google Drive, OneDrive, Dropbox or a plain folder — your documents replicate
@@ -159,8 +163,26 @@
                 <li><strong>Model downloads.</strong> On-device AI models are fetched from public model
                     repositories when you install them. Nothing about you or your documents is sent with the
                     download.</li>
-                <li><strong>Paperless-ngx import.</strong> If you import an existing archive, the app reads from
-                    the server you point it at and writes nothing back to it.</li>
+                <li><strong>Paperless-ngx import.</strong> If you import an existing archive, the app only
+                    reads from the server you point it at. If you ask it to keep fetching, it looks for new papers
+                    there by itself, on phones also while the app is closed.</li>
+                <li><strong>Papervault Web.</strong> If you switch it on, a browser on a computer in the same
+                    network can show your papers, add new ones and change their title, date and folders. You allow
+                    each browser by tapping a number in the app. Your papers travel directly between the two and are
+                    encrypted; nothing goes over the internet or to us. The page itself comes over plain http, so
+                    use it only in a network you trust. The browser keeps its pairing, but no papers, pictures or
+                    titles, except files you download. Papers you locked are not shown. It switches itself off after
+                    15 minutes without use, and you can disconnect a browser at any time.</li>
+                <li><strong>Sending to Paperless-ngx.</strong> If you switch it on, the app sends your papers to
+                    the server you enter, with their titles, dates, tags, senders, types and archive numbers.
+                    Whoever runs that server can read them. The app first shows how many papers would go and waits
+                    for your yes; after that, new papers follow by themselves. Papers you locked, and papers that
+                    are not for everybody in your vault, stay here. Two cases remain. If you use several devices, a
+                    paper you locked on another device can still be sent until both have synced, or if the other one
+                    has an older version of the app. And a copy you made with an earlier version of the app can be
+                    sent although its original is locked.</li>
+                <li><strong>Browser access by link (computers only).</strong> If you also switch on a public
+                    address for it, your papers travel through Cloudflare's servers while it is open.</li>
             </ul>
             <p>Each of these is off until you turn it on.</p>
 
@@ -174,8 +196,8 @@
             </ul>
 
             <h2>Children</h2>
-            <p>Papervault is a general-purpose filing tool, not directed at children, and collects no data from
-                anybody.</p>
+            <p>Papervault is a general-purpose filing tool, not directed at children. We collect no data
+                from anybody.</p>
 
             <h2>Your rights</h2>
             <p>Everything is on your device or in storage you control, so access, export and deletion are
