@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-12-29T13:32:11.381Z",
+  "fetchedAt": "2026-12-30T12:50:54.372Z",
   "profile": {
     "name": "Eric Trenkel",
     "login": "bostrot",
     "avatarUrl": "https://avatars.githubusercontent.com/u/7342321?v=4",
     "url": "https://github.com/bostrot",
     "followers": 174,
-    "publicRepos": 85
+    "publicRepos": 86
   },
   "totals": {
-    "stars": 5238,
+    "stars": 5239,
     "forks": 470,
-    "repos": 48,
+    "repos": 49,
     "firstRepoCreatedAt": "2016-02-03T09:31:29Z",
-    "releaseDownloads": 200957
+    "releaseDownloads": 201168
   },
   "releases": {
     "wslmanager": {
       "count": 80,
-      "downloads": 188461,
+      "downloads": 188666,
       "latestTag": "v2.8.3",
       "latestAt": "2026-12-18"
     },
@@ -30,7 +30,7 @@
     },
     "PowerToysRunPluginWinget": {
       "count": 10,
-      "downloads": 12496,
+      "downloads": 12502,
       "latestTag": "v1.4.0",
       "latestAt": "2026-12-25"
     }
@@ -41,8 +41,8 @@
       "description": "GUI for the Windows Subsystem for Linux — and native Linux/macOS VMs on Mac. Install, back up, move and configure distros without CLI flags; AI assistant with tools, MCP server for agents, remote WSL over SSH.",
       "url": "https://github.com/bostrot/wslmanager",
       "homepage": "https://wslmanager.com",
-      "stars": 4116,
-      "forks": 188,
+      "stars": 4115,
+      "forks": 187,
       "language": "Dart",
       "topics": [
         "ai",
@@ -63,14 +63,14 @@
         "wsl",
         "wsl2"
       ],
-      "pushedAt": "2026-12-29T12:52:58Z"
+      "pushedAt": "2026-12-30T04:23:01Z"
     },
     {
       "name": "telegram-support-bot",
       "description": "A Telegram ticketing/supporting system.",
       "url": "https://github.com/bostrot/telegram-support-bot",
       "homepage": "https://botspace.bostrot.com",
-      "stars": 617,
+      "stars": 618,
       "forks": 209,
       "language": "TypeScript",
       "topics": [
@@ -85,7 +85,7 @@
         "ticketing",
         "ticketing-system"
       ],
-      "pushedAt": "2026-12-29T12:29:48Z"
+      "pushedAt": "2026-12-30T09:29:51Z"
     },
     {
       "name": "PowerToysRunPluginWinget",
@@ -104,14 +104,14 @@
         "winget-cli",
         "wingetui"
       ],
-      "pushedAt": "2026-12-29T07:41:39Z"
+      "pushedAt": "2026-12-30T07:14:45Z"
     },
     {
       "name": "sennit",
       "description": "All your chats in one app, with an assistant that keeps track. Open-source messenger for Matrix and mautrix bridges, on your own server if you like.",
       "url": "https://github.com/bostrot/sennit",
       "homepage": "https://sennit.app",
-      "stars": 21,
+      "stars": 22,
       "forks": 2,
       "language": "Dart",
       "topics": [
@@ -133,7 +133,7 @@
         "unified-inbox",
         "windows"
       ],
-      "pushedAt": "2026-12-29T08:20:31Z"
+      "pushedAt": "2026-12-30T06:30:13Z"
     },
     {
       "name": "flutter_android_pip",
@@ -226,7 +226,7 @@
       "url": "https://github.com/bostrot/hacs-dx482-doorbell",
       "homepage": null,
       "stars": 8,
-      "forks": 1,
+      "forks": 2,
       "language": "Python",
       "topics": [
         "2easy",
@@ -399,7 +399,7 @@
       "forks": 0,
       "language": null,
       "topics": [],
-      "pushedAt": "2026-12-29T12:02:23Z"
+      "pushedAt": "2026-12-30T09:19:48Z"
     },
     {
       "name": "bostrot.pro",
@@ -488,7 +488,7 @@
         "privacy",
         "thermal-printer"
       ],
-      "pushedAt": "2026-12-28T15:05:12Z"
+      "pushedAt": "2026-12-30T12:32:06Z"
     },
     {
       "name": "lasercut-browser",
@@ -541,6 +541,17 @@
       "pushedAt": "2026-01-17T20:04:45Z"
     },
     {
+      "name": "papervault",
+      "description": "Papervault for Mac: downloads",
+      "url": "https://github.com/bostrot/papervault",
+      "homepage": null,
+      "stars": 0,
+      "forks": 0,
+      "language": null,
+      "topics": [],
+      "pushedAt": "2026-12-29T22:58:25Z"
+    },
+    {
       "name": "pdf_document_scanner",
       "description": null,
       "url": "https://github.com/bostrot/pdf_document_scanner",
@@ -560,7 +571,7 @@
       "forks": 0,
       "language": "HTML",
       "topics": [],
-      "pushedAt": "2026-12-29T12:01:11Z"
+      "pushedAt": "2026-12-30T09:19:09Z"
     },
     {
       "name": "ResilioBridge",
