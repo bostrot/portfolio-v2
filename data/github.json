@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T13:07:19.390Z",
+  "fetchedAt": "2027-01-01T13:40:00.313Z",
   "profile": {
     "name": "Eric Trenkel",
     "login": "bostrot",
@@ -9,16 +9,16 @@
     "publicRepos": 86
   },
   "totals": {
-    "stars": 5243,
+    "stars": 5246,
     "forks": 470,
     "repos": 49,
     "firstRepoCreatedAt": "2016-02-03T09:31:29Z",
-    "releaseDownloads": 201444
+    "releaseDownloads": 201647
   },
   "releases": {
     "wslmanager": {
       "count": 80,
-      "downloads": 188938,
+      "downloads": 189138,
       "latestTag": "v2.8.3",
       "latestAt": "2026-12-18"
     },
@@ -30,7 +30,7 @@
     },
     "PowerToysRunPluginWinget": {
       "count": 10,
-      "downloads": 12506,
+      "downloads": 12509,
       "latestTag": "v1.4.0",
       "latestAt": "2026-12-25"
     }
@@ -41,7 +41,7 @@
       "description": "GUI for the Windows Subsystem for Linux — and native Linux/macOS VMs on Mac. Install, back up, move and configure distros without CLI flags; AI assistant with tools, MCP server for agents, remote WSL over SSH.",
       "url": "https://github.com/bostrot/wslmanager",
       "homepage": "https://wslmanager.com",
-      "stars": 4116,
+      "stars": 4117,
       "forks": 187,
       "language": "Dart",
       "topics": [
@@ -63,7 +63,7 @@
         "wsl",
         "wsl2"
       ],
-      "pushedAt": "2026-12-31T04:11:59Z"
+      "pushedAt": "2027-01-01T12:38:18Z"
     },
     {
       "name": "telegram-support-bot",
@@ -85,7 +85,7 @@
         "ticketing",
         "ticketing-system"
       ],
-      "pushedAt": "2026-12-31T03:07:45Z"
+      "pushedAt": "2027-01-01T12:38:18Z"
     },
     {
       "name": "PowerToysRunPluginWinget",
@@ -104,14 +104,14 @@
         "winget-cli",
         "wingetui"
       ],
-      "pushedAt": "2026-12-31T07:17:25Z"
+      "pushedAt": "2027-01-01T12:39:11Z"
     },
     {
       "name": "sennit",
       "description": "All your chats in one app, with an assistant that keeps track. Open-source messenger for Matrix and mautrix bridges, on your own server if you like.",
       "url": "https://github.com/bostrot/sennit",
       "homepage": "https://sennit.app",
-      "stars": 25,
+      "stars": 26,
       "forks": 2,
       "language": "Dart",
       "topics": [
@@ -159,7 +159,7 @@
       "forks": 11,
       "language": "Shell",
       "topics": [],
-      "pushedAt": "2026-12-29T12:25:16Z"
+      "pushedAt": "2027-01-01T12:38:17Z"
     },
     {
       "name": "flutter_plausible_analytics",
@@ -175,7 +175,7 @@
         "plausible",
         "plausible-analytics"
       ],
-      "pushedAt": "2026-11-26T16:01:52Z"
+      "pushedAt": "2027-01-01T12:38:16Z"
     },
     {
       "name": "flutter_repo_wiki",
@@ -236,7 +236,7 @@
         "hacs-integration",
         "home-assistant"
       ],
-      "pushedAt": "2026-12-29T12:35:44Z"
+      "pushedAt": "2027-01-01T12:38:16Z"
     },
     {
       "name": "steam_keys_activator",
@@ -265,7 +265,7 @@
       "forks": 1,
       "language": "Dart",
       "topics": [],
-      "pushedAt": "2026-09-14T21:02:09Z"
+      "pushedAt": "2027-01-01T12:38:17Z"
     },
     {
       "name": "RustyFS",
@@ -287,7 +287,7 @@
       "forks": 1,
       "language": null,
       "topics": [],
-      "pushedAt": "2026-08-30T15:45:30Z"
+      "pushedAt": "2027-01-01T12:38:16Z"
     },
     {
       "name": "erics-container-repo",
@@ -309,7 +309,7 @@
       "forks": 2,
       "language": "Go",
       "topics": [],
-      "pushedAt": "2026-12-26T09:01:04Z"
+      "pushedAt": "2027-01-01T12:38:16Z"
     },
     {
       "name": "flutter_applovin",
@@ -334,6 +334,29 @@
       "pushedAt": "2019-09-12T12:48:36Z"
     },
     {
+      "name": "labelfink",
+      "description": "Type it, print it, stick it. Open source label app for the NELKO P21. Offline, no account.",
+      "url": "https://github.com/bostrot/labelfink",
+      "homepage": null,
+      "stars": 1,
+      "forks": 0,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "bluetooth-le",
+        "flutter",
+        "ios",
+        "label-maker",
+        "label-printer",
+        "nelko-p21",
+        "offline",
+        "open-source",
+        "privacy",
+        "thermal-printer"
+      ],
+      "pushedAt": "2027-01-01T12:38:17Z"
+    },
+    {
       "name": "mautrix-kleinanzeigen",
       "description": "A Matrix-Kleinanzeigen bridge (mautrix-go bridgev2): Kleinanzeigen chats in Matrix",
       "url": "https://github.com/bostrot/mautrix-kleinanzeigen",
@@ -347,7 +370,7 @@
         "matrix",
         "mautrix"
       ],
-      "pushedAt": "2026-12-10T17:05:01Z"
+      "pushedAt": "2027-01-01T12:38:16Z"
     },
     {
       "name": "wahlapp",
@@ -399,7 +422,7 @@
       "forks": 0,
       "language": null,
       "topics": [],
-      "pushedAt": "2026-12-30T12:51:28Z"
+      "pushedAt": "2026-12-31T13:07:53Z"
     },
     {
       "name": "bostrot.pro",
@@ -454,7 +477,7 @@
       "forks": 0,
       "language": "Python",
       "topics": [],
-      "pushedAt": "2026-09-06T18:58:07Z"
+      "pushedAt": "2027-01-01T12:38:17Z"
     },
     {
       "name": "homebrew-tap",
@@ -465,30 +488,7 @@
       "forks": 0,
       "language": "Ruby",
       "topics": [],
-      "pushedAt": "2026-12-29T01:37:57Z"
-    },
-    {
-      "name": "labelfink",
-      "description": "Type it, print it, stick it. Open source label app for the NELKO P21. Offline, no account.",
-      "url": "https://github.com/bostrot/labelfink",
-      "homepage": null,
-      "stars": 0,
-      "forks": 0,
-      "language": "Dart",
-      "topics": [
-        "android",
-        "bluetooth-le",
-        "flutter",
-        "ios",
-        "label-maker",
-        "label-printer",
-        "nelko-p21",
-        "offline",
-        "open-source",
-        "privacy",
-        "thermal-printer"
-      ],
-      "pushedAt": "2026-12-31T03:55:34Z"
+      "pushedAt": "2027-01-01T12:38:17Z"
     },
     {
       "name": "lasercut-browser",
@@ -499,7 +499,7 @@
       "forks": 0,
       "language": "Rust",
       "topics": [],
-      "pushedAt": "2026-11-16T17:42:50Z"
+      "pushedAt": "2027-01-01T12:38:16Z"
     },
     {
       "name": "laserhop",
@@ -510,7 +510,7 @@
       "forks": 0,
       "language": "Rust",
       "topics": [],
-      "pushedAt": "2026-11-05T20:26:03Z"
+      "pushedAt": "2027-01-01T12:38:16Z"
     },
     {
       "name": "mac-llm-finetune",
@@ -527,7 +527,7 @@
         "lora",
         "mlx"
       ],
-      "pushedAt": "2026-12-14T16:01:38Z"
+      "pushedAt": "2027-01-01T12:38:16Z"
     },
     {
       "name": "packages-repo",
@@ -560,7 +560,7 @@
       "forks": 0,
       "language": "Dart",
       "topics": [],
-      "pushedAt": "2026-08-24T19:54:24Z"
+      "pushedAt": "2027-01-01T12:38:16Z"
     },
     {
       "name": "portfolio-v2",
@@ -571,7 +571,7 @@
       "forks": 0,
       "language": "HTML",
       "topics": [],
-      "pushedAt": "2026-12-30T12:50:56Z"
+      "pushedAt": "2026-12-31T13:07:21Z"
     },
     {
       "name": "ResilioBridge",
@@ -604,7 +604,7 @@
       "forks": 0,
       "language": "HTML",
       "topics": [],
-      "pushedAt": "2026-12-28T17:15:40Z"
+      "pushedAt": "2027-01-01T12:38:16Z"
     },
     {
       "name": "senpaiclub",
@@ -615,7 +615,7 @@
       "forks": 0,
       "language": "Astro",
       "topics": [],
-      "pushedAt": "2026-12-09T16:02:14Z"
+      "pushedAt": "2027-01-01T12:38:16Z"
     }
   ]
 }
