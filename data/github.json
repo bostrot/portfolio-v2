@@ -1,36 +1,36 @@
 {
-  "fetchedAt": "2027-01-01T13:40:00.313Z",
+  "fetchedAt": "2027-01-02T12:14:45.814Z",
   "profile": {
     "name": "Eric Trenkel",
     "login": "bostrot",
     "avatarUrl": "https://avatars.githubusercontent.com/u/7342321?v=4",
     "url": "https://github.com/bostrot",
-    "followers": 174,
+    "followers": 175,
     "publicRepos": 86
   },
   "totals": {
-    "stars": 5246,
+    "stars": 5249,
     "forks": 470,
     "repos": 49,
     "firstRepoCreatedAt": "2016-02-03T09:31:29Z",
-    "releaseDownloads": 201647
+    "releaseDownloads": 202149
   },
   "releases": {
     "wslmanager": {
-      "count": 80,
-      "downloads": 189138,
-      "latestTag": "v2.8.3",
-      "latestAt": "2026-12-18"
+      "count": 81,
+      "downloads": 189634,
+      "latestTag": "v2.9.0",
+      "latestAt": "2027-01-02"
     },
     "telegram-support-bot": {
-      "count": 24,
+      "count": 25,
       "downloads": 0,
-      "latestTag": "v7.0.1",
-      "latestAt": "2026-12-27"
+      "latestTag": "v7.1.0",
+      "latestAt": "2027-01-02"
     },
     "PowerToysRunPluginWinget": {
       "count": 10,
-      "downloads": 12509,
+      "downloads": 12515,
       "latestTag": "v1.4.0",
       "latestAt": "2026-12-25"
     }
@@ -63,14 +63,14 @@
         "wsl",
         "wsl2"
       ],
-      "pushedAt": "2027-01-01T12:38:18Z"
+      "pushedAt": "2027-01-02T01:00:31Z"
     },
     {
       "name": "telegram-support-bot",
       "description": "A Telegram ticketing/supporting system.",
       "url": "https://github.com/bostrot/telegram-support-bot",
       "homepage": "https://botspace.bostrot.com",
-      "stars": 618,
+      "stars": 620,
       "forks": 209,
       "language": "TypeScript",
       "topics": [
@@ -85,14 +85,14 @@
         "ticketing",
         "ticketing-system"
       ],
-      "pushedAt": "2027-01-01T12:38:18Z"
+      "pushedAt": "2027-01-02T00:06:58Z"
     },
     {
       "name": "PowerToysRunPluginWinget",
       "description": "Winget plugin for PowerToys Run",
       "url": "https://github.com/bostrot/PowerToysRunPluginWinget",
       "homepage": null,
-      "stars": 337,
+      "stars": 338,
       "forks": 17,
       "language": "C#",
       "topics": [
@@ -104,7 +104,7 @@
         "winget-cli",
         "wingetui"
       ],
-      "pushedAt": "2027-01-01T12:39:11Z"
+      "pushedAt": "2027-01-02T07:04:43Z"
     },
     {
       "name": "sennit",
@@ -133,7 +133,7 @@
         "unified-inbox",
         "windows"
       ],
-      "pushedAt": "2026-12-31T02:29:49Z"
+      "pushedAt": "2027-01-02T11:00:28Z"
     },
     {
       "name": "flutter_android_pip",
@@ -422,7 +422,7 @@
       "forks": 0,
       "language": null,
       "topics": [],
-      "pushedAt": "2026-12-31T13:07:53Z"
+      "pushedAt": "2027-01-01T14:55:44Z"
     },
     {
       "name": "bostrot.pro",
@@ -488,7 +488,7 @@
       "forks": 0,
       "language": "Ruby",
       "topics": [],
-      "pushedAt": "2027-01-01T12:38:17Z"
+      "pushedAt": "2027-01-02T11:25:44Z"
     },
     {
       "name": "lasercut-browser",
@@ -571,7 +571,7 @@
       "forks": 0,
       "language": "HTML",
       "topics": [],
-      "pushedAt": "2026-12-31T13:07:21Z"
+      "pushedAt": "2027-01-01T14:55:21Z"
     },
     {
       "name": "ResilioBridge",
@@ -615,7 +615,7 @@
       "forks": 0,
       "language": "Astro",
       "topics": [],
-      "pushedAt": "2027-01-01T12:38:16Z"
+      "pushedAt": "2027-01-02T09:45:07Z"
     }
   ]
 }
